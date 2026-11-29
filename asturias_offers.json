@@ -1,5 +1,5 @@
 {
-  "count": 516,
+  "count": 515,
   "failed_sectors": [],
   "offers": [
     {
@@ -316,15 +316,6 @@
       "sector": "MR",
       "title": "Encargado/a electricista (ref.6356)nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006356&ret=B"
-    },
-    {
-      "date": "09/11/2026",
-      "id": "032026006374",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Nueva difusión-mediador/a comunicativo/a- (ref.:6374)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006374&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -4658,7 +4649,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "AU": {
       "count": 9,
@@ -4673,8 +4664,8 @@
       "last_crawled": "2026-11-29T08:16:45Z"
     },
     "EM": {
-      "count": 27,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "count": 26,
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "EO": {
       "count": 47,
@@ -4702,11 +4693,11 @@
     },
     "IQ": {
       "count": 4,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "MD": {
       "count": 3,
@@ -4718,7 +4709,7 @@
     },
     "MO": {
       "count": 9,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "MR": {
       "count": 20,
@@ -4726,7 +4717,7 @@
     },
     "MT": {
       "count": 3,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "PA": {
       "count": 0,
@@ -4738,7 +4729,7 @@
     },
     "PT": {
       "count": 1,
-      "last_crawled": "2026-11-28T12:44:53Z"
+      "last_crawled": "2026-11-29T12:59:02Z"
     },
     "SA": {
       "count": 79,
@@ -4761,5 +4752,5 @@
       "last_crawled": "2026-11-29T09:54:21Z"
     }
   },
-  "updated": "2026-11-29T11:20:25Z"
+  "updated": "2026-11-29T12:59:02Z"
 }
