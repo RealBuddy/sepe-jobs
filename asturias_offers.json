@@ -1,5 +1,5 @@
 {
-  "count": 527,
+  "count": 526,
   "failed_sectors": [],
   "offers": [
     {
@@ -2134,15 +2134,6 @@
       "sector": "TC",
       "title": "1 repartidor/a pedidos a domicilio (ref. 8120)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008120&ret=B"
-    },
-    {
-      "date": "11/11/2026",
-      "id": "032026008122",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "2 puestos agente comercial de concesionarios (ref.8122)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008122&ret=B"
     },
     {
       "date": "11/11/2026",
@@ -4749,7 +4740,7 @@
   "sectors": {
     "AA": {
       "count": 12,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "AO": {
       "count": 34,
@@ -4764,12 +4755,12 @@
       "last_crawled": "2026-11-27T10:34:12Z"
     },
     "CC": {
-      "count": 38,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "count": 37,
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "DO": {
       "count": 12,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "EM": {
       "count": 27,
@@ -4789,7 +4780,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "IM": {
       "count": 1,
@@ -4809,7 +4800,7 @@
     },
     "MD": {
       "count": 3,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "MN": {
       "count": 0,
@@ -4829,7 +4820,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "PC": {
       "count": 0,
@@ -4849,7 +4840,7 @@
     },
     "SP": {
       "count": 93,
-      "last_crawled": "2026-11-28T08:40:07Z"
+      "last_crawled": "2026-11-29T08:16:45Z"
     },
     "TC": {
       "count": 30,
@@ -4860,5 +4851,5 @@
       "last_crawled": "2026-11-27T10:34:12Z"
     }
   },
-  "updated": "2026-11-28T12:44:53Z"
+  "updated": "2026-11-29T08:16:45Z"
 }
