@@ -3,7 +3,7 @@
 - **Профессия (ES):** puestos técnicos/as protección contra incendios
 - **Оригинальное название:** 2 puestos técnicos/as protección contra incendios (ref.: 7752)
 - **Город:** Gijón (Asturias)
-- **Дата публикации:** 28/10/2026
+- **Дата публикации:** 30/11/2026
 - **ID оферты:** 032026007752
 
 ## 👉 Откликнуться на вакансию
