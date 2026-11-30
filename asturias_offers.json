@@ -1,5 +1,5 @@
 {
-  "count": 480,
+  "count": 479,
   "failed_sectors": [],
   "offers": [
     {
@@ -82,15 +82,6 @@
       "sector": "CC",
       "title": "Atención al cliente en salones de apuestas deportivas (ref.: 4170)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026004170&ret=B"
-    },
-    {
-      "date": "01/10/2026",
-      "id": "032026004183",
-      "municipio": "Ribadesella",
-      "provincia": "Asturias",
-      "sector": "MT",
-      "title": "2 peones de producción industrial - ribadesella (ref. 4183)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026004183&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -253,6 +244,15 @@
       "sector": "MR",
       "title": "Encargado/a electricista (ref.6356)nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006356&ret=B"
+    },
+    {
+      "date": "30/11/2026",
+      "id": "032026006374",
+      "municipio": "Navia",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Nueva difusión-mediador/a comunicativo/a- (ref.:6374)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006374&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -604,15 +604,6 @@
       "sector": "IP",
       "title": "Operario/a de producción y ajuste de máquinas (ref: 7106) nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007106&ret=B"
-    },
-    {
-      "date": "05/10/2026",
-      "id": "032026007111",
-      "municipio": "Nava",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Delineante (ref.7111)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007111&ret=B"
     },
     {
       "date": "23/11/2026",
@@ -1155,7 +1146,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007752&ret=B"
     },
     {
-      "date": "12/11/2026",
+      "date": "30/11/2026",
       "id": "032026007792",
       "municipio": "Carreño",
       "provincia": "Asturias",
@@ -1452,15 +1443,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008037&ret=B"
     },
     {
-      "date": "06/11/2026",
-      "id": "032026008042",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "PT",
-      "title": "Encargado/a de subestaciones electricas (ref: 8042)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008042&ret=B"
-    },
-    {
       "date": "20/11/2026",
       "id": "032026008044",
       "municipio": "Llanera",
@@ -1549,15 +1531,6 @@
       "sector": "CC",
       "title": "Encargado/a de almacén (ref.: 8062)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008062&ret=B"
-    },
-    {
-      "date": "09/11/2026",
-      "id": "032026008064",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Ingeniero/a químico (programa investigo) - (ref: 8064)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008064&ret=B"
     },
     {
       "date": "09/11/2026",
@@ -1729,15 +1702,6 @@
       "sector": "AO",
       "title": "nueva difusión - auxiliar administrativo/a con discapacidad (ref.8126)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008126&ret=B"
-    },
-    {
-      "date": "11/11/2026",
-      "id": "032026008130",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Asesor/a fiscal (ref.: 8130)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008130&ret=B"
     },
     {
       "date": "11/11/2026",
@@ -4062,6 +4026,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008525&ret=B"
     },
     {
+      "date": "30/11/2026",
+      "id": "032026008526",
+      "municipio": "San tirso de abres",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Personal para área marketing y publicidad (ref. 8526) contrato en prácticas 2026-2027",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008526&ret=B"
+    },
+    {
       "date": "27/11/2026",
       "id": "032026008528",
       "municipio": "Llanera",
@@ -4225,6 +4198,24 @@
     },
     {
       "date": "30/11/2026",
+      "id": "032026008552",
+      "municipio": "Langreo",
+      "provincia": "Asturias",
+      "sector": "MT",
+      "title": "Operario/a de producción (ref:8552)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008552&ret=B"
+    },
+    {
+      "date": "30/11/2026",
+      "id": "032026008553",
+      "municipio": "Ribadedeva",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "Instalador/a estructuras metálicas ligeras (ref. 8553)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008553&ret=B"
+    },
+    {
+      "date": "30/11/2026",
       "id": "032026008555",
       "municipio": "Quiros",
       "provincia": "Asturias",
@@ -4334,7 +4325,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "AU": {
       "count": 8,
@@ -4350,7 +4341,7 @@
     },
     "EM": {
       "count": 26,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "EO": {
       "count": 44,
@@ -4377,12 +4368,12 @@
       "last_crawled": "2026-11-30T12:46:51Z"
     },
     "IQ": {
-      "count": 4,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "count": 3,
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "MD": {
       "count": 0,
@@ -4393,8 +4384,8 @@
       "last_crawled": "2026-11-30T12:46:51Z"
     },
     "MO": {
-      "count": 9,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "count": 10,
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "MR": {
       "count": 18,
@@ -4402,7 +4393,7 @@
     },
     "MT": {
       "count": 3,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "PA": {
       "count": 0,
@@ -4413,8 +4404,8 @@
       "last_crawled": "2026-11-30T11:08:35Z"
     },
     "PT": {
-      "count": 1,
-      "last_crawled": "2026-11-29T12:59:02Z"
+      "count": 0,
+      "last_crawled": "2026-11-30T14:57:17Z"
     },
     "SA": {
       "count": 78,
@@ -4437,5 +4428,5 @@
       "last_crawled": "2026-11-30T11:08:35Z"
     }
   },
-  "updated": "2026-11-30T12:46:51Z"
+  "updated": "2026-11-30T14:57:17Z"
 }
