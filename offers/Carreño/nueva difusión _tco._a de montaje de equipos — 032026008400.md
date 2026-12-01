@@ -1,9 +1,9 @@
-# Tco./a de producción y servicio de asistencia técnica (sat)
+# nueva difusión :tco./a de montaje de equipos
 
-- **Профессия (ES):** Tco./a de producción y servicio de asistencia técnica (sat)
-- **Оригинальное название:** Tco./a de producción y servicio de asistencia técnica (sat) (ref: 8400)
+- **Профессия (ES):** nueva difusión :tco./a de montaje de equipos
+- **Оригинальное название:** nueva difusión :tco./a de montaje de equipos (ref: 8400)
 - **Город:** Carreño (Asturias)
-- **Дата публикации:** 23/11/2026
+- **Дата публикации:** 01/12/2026
 - **ID оферты:** 032026008400
 
 ## 👉 Откликнуться на вакансию
