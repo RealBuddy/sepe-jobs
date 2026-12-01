@@ -3,7 +3,7 @@
 - **Профессия (ES):** puestos oficiales de fontanería, calefacción y gas
 - **Оригинальное название:** 2 puestos oficiales de fontanería, calefacción y gas (ref.: 7894)
 - **Город:** Gijón (Asturias)
-- **Дата публикации:** 03/11/2026
+- **Дата публикации:** 01/12/2026
 - **ID оферты:** 032026007894
 
 ## 👉 Откликнуться на вакансию
