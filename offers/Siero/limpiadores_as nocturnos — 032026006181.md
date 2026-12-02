@@ -1,9 +1,9 @@
-# новый диффузионный очиститель
+# limpiadores/as nocturnos
 
-- **Профессия (ES):** Nueva difusión limpiador/a
-- **Оригинальное название:** Nueva difusión limpiador/a (ref. 6181)
+- **Профессия (ES):** limpiadores/as nocturnos
+- **Оригинальное название:** 3 limpiadores/as nocturnos (ref. 6181)
 - **Город:** Siero (Asturias)
-- **Дата публикации:** 20/11/2026
+- **Дата публикации:** 02/12/2026
 - **ID оферты:** 032026006181
 
 ## 👉 Откликнуться на вакансию
