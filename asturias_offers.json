@@ -552,15 +552,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007114&ret=B"
     },
     {
-      "date": "06/10/2026",
-      "id": "032026007139",
-      "municipio": "Cudillero",
-      "provincia": "Asturias",
-      "sector": "MO",
-      "title": "1 oficial 1ª electromecánico- empresa aqualia- (ref. 7139)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007139&ret=B"
-    },
-    {
       "date": "19/11/2026",
       "id": "032026007158",
       "municipio": "Langreo",
@@ -1522,15 +1513,6 @@
       "sector": "SA",
       "title": "Higienista bucodental (ref.8150)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008150&ret=B"
-    },
-    {
-      "date": "12/11/2026",
-      "id": "032026008156",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Promotor/a laboral (ref.:8156)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008156&ret=B"
     },
     {
       "date": "12/11/2026",
@@ -3927,6 +3909,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008587&ret=B"
     },
     {
+      "date": "02/12/2026",
+      "id": "032026008588",
+      "municipio": "San martin del rey aurelio",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Programa investigo. especialista en desarrollo de materiales antimicrobianos (ref. 8588)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008588&ret=B"
+    },
+    {
       "date": "01/12/2026",
       "id": "032026008589",
       "municipio": "Coaña",
@@ -4153,6 +4144,24 @@
     },
     {
       "date": "02/12/2026",
+      "id": "032026008617",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Técnico/a de comunicación (ref.: 8617)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008617&ret=B"
+    },
+    {
+      "date": "02/12/2026",
+      "id": "032026008618",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Tecnico/a superior en prevencion de riesgos laborales (ref.:8618)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008618&ret=B"
+    },
+    {
+      "date": "02/12/2026",
       "id": "032026008620",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -4213,15 +4222,6 @@
       "sector": "IP",
       "title": "Operario/a de metal (ref.: 8630)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008630&ret=B"
-    },
-    {
-      "date": "17/11/2026",
-      "id": "122026009756",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Mediador comunicativo/intérprete de lengua de signos",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=122026009756&ret=B"
     }
   ],
   "sectors": {
@@ -4235,7 +4235,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "AU": {
       "count": 7,
@@ -4251,7 +4251,7 @@
     },
     "EM": {
       "count": 25,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "EO": {
       "count": 36,
@@ -4278,12 +4278,12 @@
       "last_crawled": "2026-12-03T01:25:48Z"
     },
     "IQ": {
-      "count": 6,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "count": 7,
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "MD": {
       "count": 0,
@@ -4294,8 +4294,8 @@
       "last_crawled": "2026-12-03T01:25:48Z"
     },
     "MO": {
-      "count": 10,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "count": 9,
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "MR": {
       "count": 18,
@@ -4303,7 +4303,7 @@
     },
     "MT": {
       "count": 3,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "PA": {
       "count": 0,
@@ -4315,7 +4315,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-01T22:17:42Z"
+      "last_crawled": "2026-12-03T03:29:18Z"
     },
     "SA": {
       "count": 78,
@@ -4338,5 +4338,5 @@
       "last_crawled": "2026-12-02T23:55:47Z"
     }
   },
-  "updated": "2026-12-03T01:25:48Z"
+  "updated": "2026-12-03T03:29:18Z"
 }
