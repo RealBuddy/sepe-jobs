@@ -1,16 +1,7 @@
 {
-  "count": 479,
+  "count": 474,
   "failed_sectors": [],
   "offers": [
-    {
-      "date": "04/11/2026",
-      "id": "032026000244",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "MT",
-      "title": "Operario/a con discapacidad (ref: 244)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026000244&ret=B"
-    },
     {
       "date": "17/11/2026",
       "id": "032026002877",
@@ -552,6 +543,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007093&ret=B"
     },
     {
+      "date": "03/12/2026",
+      "id": "032026007111",
+      "municipio": "Nava",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "nueva difusión delineante (ref.7111)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007111&ret=B"
+    },
+    {
       "date": "23/11/2026",
       "id": "032026007114",
       "municipio": "Peñamellera baja",
@@ -642,7 +642,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007274&ret=B"
     },
     {
-      "date": "19/11/2026",
+      "date": "03/12/2026",
       "id": "032026007285",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -1074,15 +1074,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007947&ret=B"
     },
     {
-      "date": "04/11/2026",
-      "id": "032026007954",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Asesor/a y gestor fiscal (ref: 7954)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007954&ret=B"
-    },
-    {
       "date": "03/12/2026",
       "id": "032026007979",
       "municipio": "Langreo",
@@ -1324,15 +1315,6 @@
       "sector": "SP",
       "title": "Limpiador/a (ref. 8090)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008090&ret=B"
-    },
-    {
-      "date": "10/11/2026",
-      "id": "032026008091",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Asesoría jurídica (ref: 8091)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008091&ret=B"
     },
     {
       "date": "10/11/2026",
@@ -2155,15 +2137,6 @@
     },
     {
       "date": "19/11/2026",
-      "id": "032026008339",
-      "municipio": "Mieres",
-      "provincia": "Asturias",
-      "sector": "MO",
-      "title": "Electricistas para gijón y mieres (ref:8339)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008339&ret=B"
-    },
-    {
-      "date": "19/11/2026",
       "id": "032026008340",
       "municipio": "Aviles",
       "provincia": "Asturias",
@@ -2541,7 +2514,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008412&ret=B"
     },
     {
-      "date": "23/11/2026",
+      "date": "03/12/2026",
       "id": "032026008414",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -2773,24 +2746,6 @@
       "sector": "CC",
       "title": "Ayudante/a de dependiente/a (ref.: 8449)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008449&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008450",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Técnico/a en sistemas informáticos (ref.8450)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008450&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008453",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Programador/a para erp (ref.8453)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008453&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -4325,7 +4280,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "AU": {
       "count": 7,
@@ -4340,8 +4295,8 @@
       "last_crawled": "2026-12-04T01:42:50Z"
     },
     "EM": {
-      "count": 25,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "count": 22,
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "EO": {
       "count": 37,
@@ -4369,11 +4324,11 @@
     },
     "IQ": {
       "count": 7,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "MD": {
       "count": 0,
@@ -4384,16 +4339,16 @@
       "last_crawled": "2026-12-04T03:48:23Z"
     },
     "MO": {
-      "count": 9,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "count": 8,
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "MR": {
       "count": 17,
       "last_crawled": "2026-12-04T03:48:23Z"
     },
     "MT": {
-      "count": 3,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "count": 2,
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "PA": {
       "count": 0,
@@ -4405,7 +4360,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-03T03:29:18Z"
+      "last_crawled": "2026-12-04T05:00:14Z"
     },
     "SA": {
       "count": 83,
@@ -4428,5 +4383,5 @@
       "last_crawled": "2026-12-04T02:53:53Z"
     }
   },
-  "updated": "2026-12-04T03:48:23Z"
+  "updated": "2026-12-04T05:00:14Z"
 }
