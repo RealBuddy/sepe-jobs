@@ -1,5 +1,5 @@
 {
-  "count": 483,
+  "count": 481,
   "failed_sectors": [],
   "offers": [
     {
@@ -93,6 +93,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026004426&ret=B"
     },
     {
+      "date": "03/12/2026",
+      "id": "032026004655",
+      "municipio": "Navia",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "Nueva difusión-5 operarios/as de montaje de andamios y/o aislamientos (ref.:4655)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026004655&ret=B"
+    },
+    {
       "date": "13/11/2026",
       "id": "032026005279",
       "municipio": "Siero",
@@ -118,6 +127,15 @@
       "sector": "TH",
       "title": "Ayudante de cocina (ref.: 5457) nueva difusion",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005457&ret=B"
+    },
+    {
+      "date": "03/12/2026",
+      "id": "032026005530",
+      "municipio": "Aviles",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "nueva difusión albañil/a (ref. 5530)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005530&ret=B"
     },
     {
       "date": "23/11/2026",
@@ -462,6 +480,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006918&ret=B"
     },
     {
+      "date": "03/12/2026",
+      "id": "032026006919",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "TH",
+      "title": "Camarero/a (ref.: 6919) nueva difusion",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006919&ret=B"
+    },
+    {
       "date": "19/11/2026",
       "id": "032026006928",
       "municipio": "Oviedo",
@@ -487,15 +514,6 @@
       "sector": "SA",
       "title": "nueva difusión:- gerocultor/a (ref. 6977)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006977&ret=B"
-    },
-    {
-      "date": "04/11/2026",
-      "id": "032026007016",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Operario/a de mantenimiento ( ref. 7016 )",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007016&ret=B"
     },
     {
       "date": "30/09/2026",
@@ -685,24 +703,6 @@
       "sector": "SA",
       "title": "Auxiliar de geriatría (ref: 7366)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007366&ret=B"
-    },
-    {
-      "date": "19/11/2026",
-      "id": "032026007377",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Albañil oficial 1ª (ref. 7377)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007377&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026007417",
-      "municipio": "Carreño",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Encargado/a de establecimiento (ref.: 7417) nuevos requisitos",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007417&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -2191,15 +2191,6 @@
     },
     {
       "date": "19/11/2026",
-      "id": "032026008343",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "2 puestos de ayudante camarero/a (ref.: 8343)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008343&ret=B"
-    },
-    {
-      "date": "19/11/2026",
       "id": "032026008346",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -2215,15 +2206,6 @@
       "sector": "CC",
       "title": "Delegado/a comercial (ref: 8347)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008347&ret=B"
-    },
-    {
-      "date": "19/11/2026",
-      "id": "032026008350",
-      "municipio": "Boal",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Auxiliar administrativo/a ayto boal programa contratos formativos para la obtención de la práctica profesional (ref.:8350)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008350&ret=B"
     },
     {
       "date": "20/11/2026",
@@ -2350,15 +2332,6 @@
       "sector": "AO",
       "title": "Auxiliar administrativo/a (ref.:8367)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008367&ret=B"
-    },
-    {
-      "date": "19/11/2026",
-      "id": "032026008368",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Montador/a instalaciones de climatización (ref: 8368)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008368&ret=B"
     },
     {
       "date": "19/11/2026",
@@ -2722,15 +2695,6 @@
     },
     {
       "date": "24/11/2026",
-      "id": "032026008435",
-      "municipio": "Carreño",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Cocinero/a especializado/a en cocina india y pakistaní.(ref.: 8435)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008435&ret=B"
-    },
-    {
-      "date": "24/11/2026",
       "id": "032026008436",
       "municipio": "Grandas de salime",
       "provincia": "Asturias",
@@ -2755,15 +2719,6 @@
       "sector": "TH",
       "title": "Recepcionista de hotel (ref. 8438)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008438&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008439",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "2 albañiles oficiales 1ª (ref. 8439)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008439&ret=B"
     },
     {
       "date": "27/11/2026",
@@ -2863,15 +2818,6 @@
       "sector": "EM",
       "title": "Técnico/a en sistemas informáticos (ref.8450)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008450&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008452",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Consultor/a de negocio en erp (ref.8452)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008452&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -2989,15 +2935,6 @@
       "sector": "DO",
       "title": "Director/a taller de empleo de teverga (ref. 8467) ¡¡¡modificacion requisitos!!!",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008467&ret=B"
-    },
-    {
-      "date": "25/11/2026",
-      "id": "032026008469",
-      "municipio": "Laviana",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Ayudante cocina (ref:8469)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008469&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -3385,15 +3322,6 @@
       "sector": "SP",
       "title": "Limpiador/a (ref.8521)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008521&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026008522",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Ayudante/a de cocina avanzado/a (ref: 8522)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008522&ret=B"
     },
     {
       "date": "27/11/2026",
@@ -4053,7 +3981,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008604&ret=B"
     },
     {
-      "date": "02/12/2026",
+      "date": "03/12/2026",
       "id": "032026008605",
       "municipio": "Tineo",
       "provincia": "Asturias",
@@ -4206,6 +4134,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008628&ret=B"
     },
     {
+      "date": "04/12/2026",
+      "id": "032026008629",
+      "municipio": "Amieva",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "Aparejador/a contrato formativo adquisición práctica profesional. ayto. de amieva (ref.8629)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008629&ret=B"
+    },
+    {
       "date": "02/12/2026",
       "id": "032026008630",
       "municipio": "Oviedo",
@@ -4222,6 +4159,33 @@
       "sector": "SP",
       "title": "Monitor/a de mecánica y reparación de bicicletas (ref. 8632)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008632&ret=B"
+    },
+    {
+      "date": "03/12/2026",
+      "id": "032026008633",
+      "municipio": "Tapia de casariego",
+      "provincia": "Asturias",
+      "sector": "AO",
+      "title": "Administrativo/a ayto tapia de casariego programa contratos formativos para la obtención de la práctica profesional (ref.:8633)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008633&ret=B"
+    },
+    {
+      "date": "03/12/2026",
+      "id": "032026008634",
+      "municipio": "Tapia de casariego",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "2 operarios/as servicios múltiples ayto tapia casariego ple itinerarios integrales de activación en el ámbito local (ref:8634)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008634&ret=B"
+    },
+    {
+      "date": "03/12/2026",
+      "id": "032026008635",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "AO",
+      "title": "Auxiliar administrativo/a (ref.: 8635)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008635&ret=B"
     },
     {
       "date": "03/12/2026",
@@ -4249,6 +4213,15 @@
       "sector": "SP",
       "title": "Limpiador/a (ref. 8641)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008641&ret=B"
+    },
+    {
+      "date": "03/12/2026",
+      "id": "032026008643",
+      "municipio": "Villayon",
+      "provincia": "Asturias",
+      "sector": "AO",
+      "title": "Técnico/a de apoyo contabilidad ayto villayón programa contratos formativos para obtención de la práctica profesional (ref.:8643)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008643&ret=B"
     },
     {
       "date": "03/12/2026",
@@ -4333,6 +4306,15 @@
     },
     {
       "date": "03/12/2026",
+      "id": "032026008657",
+      "municipio": "Navia",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "Peón/a de la construcción (ref.:8657)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008657&ret=B"
+    },
+    {
+      "date": "03/12/2026",
       "id": "032026008659",
       "municipio": "Aller",
       "provincia": "Asturias",
@@ -4356,8 +4338,8 @@
       "last_crawled": "2026-12-04T01:42:50Z"
     },
     "AO": {
-      "count": 28,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "count": 29,
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "AR": {
       "count": 0,
@@ -4365,7 +4347,7 @@
     },
     "AU": {
       "count": 7,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "CC": {
       "count": 36,
@@ -4380,12 +4362,12 @@
       "last_crawled": "2026-12-03T03:29:18Z"
     },
     "EO": {
-      "count": 36,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "count": 37,
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "FE": {
       "count": 3,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "IA": {
       "count": 7,
@@ -4397,7 +4379,7 @@
     },
     "IM": {
       "count": 2,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "IP": {
       "count": 25,
@@ -4437,7 +4419,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "last_crawled": "2026-12-04T02:53:53Z"
     },
     "PT": {
       "count": 0,
@@ -4460,9 +4442,9 @@
       "last_crawled": "2026-12-03T01:25:48Z"
     },
     "TH": {
-      "count": 47,
-      "last_crawled": "2026-12-02T23:55:47Z"
+      "count": 43,
+      "last_crawled": "2026-12-04T02:53:53Z"
     }
   },
-  "updated": "2026-12-04T01:42:50Z"
+  "updated": "2026-12-04T02:53:53Z"
 }

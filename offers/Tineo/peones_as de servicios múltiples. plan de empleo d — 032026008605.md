@@ -3,7 +3,7 @@
 - **Профессия (ES):** peones/as de servicios múltiples. plan de empleo del ayuntamiento de tineo
 - **Оригинальное название:** 4 peones/as de servicios múltiples. plan de empleo del ayuntamiento de tineo. (ref:8605)
 - **Город:** Tineo (Asturias)
-- **Дата публикации:** 02/12/2026
+- **Дата публикации:** 03/12/2026
 - **ID оферты:** 032026008605
 
 ## 👉 Откликнуться на вакансию
