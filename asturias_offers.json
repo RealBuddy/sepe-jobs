@@ -1039,15 +1039,6 @@
     },
     {
       "date": "05/11/2026",
-      "id": "032026007986",
-      "municipio": "Tineo",
-      "provincia": "Asturias",
-      "sector": "MT",
-      "title": "Operario/a de producción (ref: 7986)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007986&ret=B"
-    },
-    {
-      "date": "05/11/2026",
       "id": "032026007991",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -3522,15 +3513,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008587&ret=B"
     },
     {
-      "date": "02/12/2026",
-      "id": "032026008588",
-      "municipio": "San martin del rey aurelio",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Programa investigo. especialista en desarrollo de materiales antimicrobianos (ref. 8588)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008588&ret=B"
-    },
-    {
       "date": "01/12/2026",
       "id": "032026008589",
       "municipio": "Coaña",
@@ -4054,6 +4036,15 @@
     },
     {
       "date": "04/12/2026",
+      "id": "032026008662",
+      "municipio": "Carreño",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Ingeniero/a de procesos de tecnología de fabricación (ref.: 8662)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008662&ret=B"
+    },
+    {
+      "date": "04/12/2026",
       "id": "032026008663",
       "municipio": "Oviedo",
       "provincia": "Asturias",
@@ -4243,6 +4234,15 @@
     },
     {
       "date": "04/12/2026",
+      "id": "032026008686",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Ingeniero/a de proyecto (ref.: 8686)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008686&ret=B"
+    },
+    {
+      "date": "04/12/2026",
       "id": "032026008687",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -4262,7 +4262,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "AU": {
       "count": 7,
@@ -4277,8 +4277,8 @@
       "last_crawled": "2026-12-05T08:45:18Z"
     },
     "EM": {
-      "count": 22,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "count": 23,
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "EO": {
       "count": 40,
@@ -4306,11 +4306,11 @@
     },
     "IQ": {
       "count": 7,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "MD": {
       "count": 0,
@@ -4322,15 +4322,15 @@
     },
     "MO": {
       "count": 8,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "MR": {
       "count": 17,
       "last_crawled": "2026-12-05T11:24:37Z"
     },
     "MT": {
-      "count": 2,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "count": 1,
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "PA": {
       "count": 0,
@@ -4342,7 +4342,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-04T05:00:14Z"
+      "last_crawled": "2026-12-05T12:59:25Z"
     },
     "SA": {
       "count": 83,
@@ -4365,5 +4365,5 @@
       "last_crawled": "2026-12-05T10:15:41Z"
     }
   },
-  "updated": "2026-12-05T11:24:37Z"
+  "updated": "2026-12-05T12:59:25Z"
 }
