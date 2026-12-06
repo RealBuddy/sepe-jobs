@@ -1,5 +1,5 @@
 {
-  "count": 472,
+  "count": 466,
   "failed_sectors": [],
   "offers": [
     {
@@ -183,15 +183,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005825&ret=B"
     },
     {
-      "date": "16/11/2026",
-      "id": "032026005872",
-      "municipio": "el",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Gerocultor/a (ref.:5872)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005872&ret=B"
-    },
-    {
       "date": "02/12/2026",
       "id": "032026006091",
       "municipio": "Oviedo",
@@ -280,15 +271,6 @@
       "sector": "TH",
       "title": "nueva difusión camarero/a (ref.6498)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006498&ret=B"
-    },
-    {
-      "date": "07/09/2026",
-      "id": "032026006538",
-      "municipio": "Llanes",
-      "provincia": "Asturias",
-      "sector": "AA",
-      "title": "Jardinero/a (ref.6538)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006538&ret=B"
     },
     {
       "date": "26/11/2026",
@@ -1072,15 +1054,6 @@
       "sector": "SA",
       "title": "Fisioterapeuta (ref. 8013)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008013&ret=B"
-    },
-    {
-      "date": "06/11/2026",
-      "id": "032026008016",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Tasoc (ref. 8016)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008016&ret=B"
     },
     {
       "date": "02/12/2026",
@@ -2596,15 +2569,6 @@
     },
     {
       "date": "24/11/2026",
-      "id": "032026008457",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Logopeda (ref.: 8457)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008457&ret=B"
-    },
-    {
-      "date": "24/11/2026",
       "id": "032026008458",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -2656,15 +2620,6 @@
       "sector": "CC",
       "title": "Mozo/a de almacén textil (ref.8464)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008464&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008466",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Trabajador/a social (ref.: 8466)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008466&ret=B"
     },
     {
       "date": "04/12/2026",
@@ -2809,15 +2764,6 @@
       "sector": "SP",
       "title": "Monitor/a de pilates, yoga y gerontogimnasia (ref.8488)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008488&ret=B"
-    },
-    {
-      "date": "25/11/2026",
-      "id": "032026008490",
-      "municipio": "Illano",
-      "provincia": "Asturias",
-      "sector": "AA",
-      "title": "Ingeniero/a técnico forestal ayto de illano programa contratos formativos para la obtención de práctica profesional (ref.:8490)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008490&ret=B"
     },
     {
       "date": "26/11/2026",
@@ -4253,8 +4199,8 @@
   ],
   "sectors": {
     "AA": {
-      "count": 11,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "count": 9,
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "AO": {
       "count": 30,
@@ -4270,11 +4216,11 @@
     },
     "CC": {
       "count": 35,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "DO": {
       "count": 12,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "EM": {
       "count": 23,
@@ -4294,7 +4240,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "IM": {
       "count": 2,
@@ -4314,7 +4260,7 @@
     },
     "MD": {
       "count": 0,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "MN": {
       "count": 0,
@@ -4334,7 +4280,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "PC": {
       "count": 0,
@@ -4353,8 +4299,8 @@
       "last_crawled": "2026-12-05T11:24:37Z"
     },
     "SP": {
-      "count": 100,
-      "last_crawled": "2026-12-05T08:45:18Z"
+      "count": 96,
+      "last_crawled": "2026-12-06T08:30:57Z"
     },
     "TC": {
       "count": 25,
@@ -4365,5 +4311,5 @@
       "last_crawled": "2026-12-05T10:15:41Z"
     }
   },
-  "updated": "2026-12-05T12:59:25Z"
+  "updated": "2026-12-06T08:30:57Z"
 }
