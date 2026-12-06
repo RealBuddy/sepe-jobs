@@ -1,5 +1,5 @@
 {
-  "count": 464,
+  "count": 462,
   "failed_sectors": [],
   "offers": [
     {
@@ -379,15 +379,6 @@
       "sector": "IP",
       "title": "Calderero/a (ref: 6813)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006813&ret=B"
-    },
-    {
-      "date": "06/11/2026",
-      "id": "032026006835",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "MO",
-      "title": "nueva difusión dos montadores/as de estructuras metálicas (ref. 6835)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006835&ret=B"
     },
     {
       "date": "27/11/2026",
@@ -2578,15 +2569,6 @@
     },
     {
       "date": "24/11/2026",
-      "id": "032026008462",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Técnico/a superior en marketing y publicidad (ref.: 8462)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008462&ret=B"
-    },
-    {
-      "date": "24/11/2026",
       "id": "032026008463",
       "municipio": "Villaviciosa",
       "provincia": "Asturias",
@@ -4190,7 +4172,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "AU": {
       "count": 7,
@@ -4205,8 +4187,8 @@
       "last_crawled": "2026-12-06T08:30:57Z"
     },
     "EM": {
-      "count": 23,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "count": 22,
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "EO": {
       "count": 40,
@@ -4234,11 +4216,11 @@
     },
     "IQ": {
       "count": 7,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "MD": {
       "count": 0,
@@ -4249,8 +4231,8 @@
       "last_crawled": "2026-12-06T11:15:58Z"
     },
     "MO": {
-      "count": 8,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "count": 7,
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "MR": {
       "count": 17,
@@ -4258,7 +4240,7 @@
     },
     "MT": {
       "count": 1,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "PA": {
       "count": 0,
@@ -4270,7 +4252,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-05T12:59:25Z"
+      "last_crawled": "2026-12-06T12:56:04Z"
     },
     "SA": {
       "count": 82,
@@ -4293,5 +4275,5 @@
       "last_crawled": "2026-12-06T09:56:59Z"
     }
   },
-  "updated": "2026-12-06T11:15:58Z"
+  "updated": "2026-12-06T12:56:04Z"
 }
