@@ -1,5 +1,5 @@
 {
-  "count": 466,
+  "count": 465,
   "failed_sectors": [],
   "offers": [
     {
@@ -973,15 +973,6 @@
       "sector": "EO",
       "title": "2 puestos oficiales de fontanería, calefacción y gas (ref.: 7894)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007894&ret=B"
-    },
-    {
-      "date": "18/11/2026",
-      "id": "032026007925",
-      "municipio": "Aller",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Ayudante camarero (ref:7925)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007925&ret=B"
     },
     {
       "date": "18/11/2026",
@@ -4204,7 +4195,7 @@
     },
     "AO": {
       "count": 30,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "AR": {
       "count": 0,
@@ -4212,7 +4203,7 @@
     },
     "AU": {
       "count": 7,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "CC": {
       "count": 35,
@@ -4228,11 +4219,11 @@
     },
     "EO": {
       "count": 40,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "FE": {
       "count": 3,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "IA": {
       "count": 8,
@@ -4244,7 +4235,7 @@
     },
     "IM": {
       "count": 2,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "IP": {
       "count": 22,
@@ -4284,7 +4275,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "last_crawled": "2026-12-06T09:56:59Z"
     },
     "PT": {
       "count": 0,
@@ -4307,9 +4298,9 @@
       "last_crawled": "2026-12-05T11:24:37Z"
     },
     "TH": {
-      "count": 37,
-      "last_crawled": "2026-12-05T10:15:41Z"
+      "count": 36,
+      "last_crawled": "2026-12-06T09:56:59Z"
     }
   },
-  "updated": "2026-12-06T08:30:57Z"
+  "updated": "2026-12-06T09:56:59Z"
 }
