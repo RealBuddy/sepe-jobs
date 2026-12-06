@@ -1,5 +1,5 @@
 {
-  "count": 465,
+  "count": 464,
   "failed_sectors": [],
   "offers": [
     {
@@ -1036,15 +1036,6 @@
       "sector": "SP",
       "title": "Auxiliar de ayuda a domicilio (ref:8012)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008012&ret=B"
-    },
-    {
-      "date": "06/11/2026",
-      "id": "032026008013",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Fisioterapeuta (ref. 8013)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008013&ret=B"
     },
     {
       "date": "02/12/2026",
@@ -4227,7 +4218,7 @@
     },
     "IA": {
       "count": 8,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "IG": {
       "count": 0,
@@ -4239,7 +4230,7 @@
     },
     "IP": {
       "count": 22,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "IQ": {
       "count": 7,
@@ -4255,7 +4246,7 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "MO": {
       "count": 8,
@@ -4263,7 +4254,7 @@
     },
     "MR": {
       "count": 17,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "MT": {
       "count": 1,
@@ -4282,12 +4273,12 @@
       "last_crawled": "2026-12-05T12:59:25Z"
     },
     "SA": {
-      "count": 83,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "count": 82,
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "SF": {
       "count": 1,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "SP": {
       "count": 96,
@@ -4295,12 +4286,12 @@
     },
     "TC": {
       "count": 25,
-      "last_crawled": "2026-12-05T11:24:37Z"
+      "last_crawled": "2026-12-06T11:15:58Z"
     },
     "TH": {
       "count": 36,
       "last_crawled": "2026-12-06T09:56:59Z"
     }
   },
-  "updated": "2026-12-06T09:56:59Z"
+  "updated": "2026-12-06T11:15:58Z"
 }
