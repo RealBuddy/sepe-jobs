@@ -1,5 +1,5 @@
 {
-  "count": 447,
+  "count": 445,
   "failed_sectors": [],
   "offers": [
     {
@@ -2290,15 +2290,6 @@
     },
     {
       "date": "23/11/2026",
-      "id": "032026008432",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Auxiliar de enfermería (ref.:8432)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008432&ret=B"
-    },
-    {
-      "date": "23/11/2026",
       "id": "032026008433",
       "municipio": "Aviles",
       "provincia": "Asturias",
@@ -2458,15 +2449,6 @@
       "sector": "TC",
       "title": "Repartidor/a de paquetería (ref.: 8461)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008461&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008463",
-      "municipio": "Villaviciosa",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Oficial de primera (ref: 8463)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008463&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -4065,7 +4047,7 @@
     },
     "IA": {
       "count": 8,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "IG": {
       "count": 0,
@@ -4076,8 +4058,8 @@
       "last_crawled": "2026-12-08T12:51:56Z"
     },
     "IP": {
-      "count": 21,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "count": 20,
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "IQ": {
       "count": 7,
@@ -4093,7 +4075,7 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "MO": {
       "count": 7,
@@ -4101,7 +4083,7 @@
     },
     "MR": {
       "count": 15,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "MT": {
       "count": 1,
@@ -4120,12 +4102,12 @@
       "last_crawled": "2026-12-07T14:45:44Z"
     },
     "SA": {
-      "count": 81,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "count": 80,
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "SF": {
       "count": 1,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "SP": {
       "count": 92,
@@ -4133,12 +4115,12 @@
     },
     "TC": {
       "count": 24,
-      "last_crawled": "2026-12-07T12:29:37Z"
+      "last_crawled": "2026-12-08T13:51:43Z"
     },
     "TH": {
       "count": 35,
       "last_crawled": "2026-12-08T12:51:56Z"
     }
   },
-  "updated": "2026-12-08T12:51:56Z"
+  "updated": "2026-12-08T13:51:43Z"
 }
