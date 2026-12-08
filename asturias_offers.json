@@ -1,5 +1,5 @@
 {
-  "count": 451,
+  "count": 447,
   "failed_sectors": [],
   "offers": [
     {
@@ -766,15 +766,6 @@
       "sector": "TH",
       "title": "nueva difusión camarero/a (ref. 7661)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007661&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026007666",
-      "municipio": "Cangas de onis",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "2 peón/a obras públicas-plan local de empleo/itin.integ.activ.ámbito local-ayto.de cangas de onís(ref.7666)-nueva difusión",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007666&ret=B"
     },
     {
       "date": "27/11/2026",
@@ -2020,15 +2011,6 @@
     },
     {
       "date": "19/11/2026",
-      "id": "032026008364",
-      "municipio": "Parres",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Ayudante de cocina(ref:8364)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008364&ret=B"
-    },
-    {
-      "date": "19/11/2026",
       "id": "032026008367",
       "municipio": "Coaña",
       "provincia": "Asturias",
@@ -2434,15 +2416,6 @@
     },
     {
       "date": "24/11/2026",
-      "id": "032026008448",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "FE",
-      "title": "Electromecánico/a (ref. 8448)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008448&ret=B"
-    },
-    {
-      "date": "24/11/2026",
       "id": "032026008449",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -2602,15 +2575,6 @@
       "sector": "EO",
       "title": "Peón/a de equipo de aglomerado (ref.:8483)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008483&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026008486",
-      "municipio": "Parres",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Administrativo/a contrato formativo adquisición de la práctica profesional ayto. de parres (ref.8486)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008486&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -4068,8 +4032,8 @@
       "last_crawled": "2026-12-08T11:37:29Z"
     },
     "AO": {
-      "count": 30,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "count": 29,
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "AR": {
       "count": 0,
@@ -4077,7 +4041,7 @@
     },
     "AU": {
       "count": 7,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "CC": {
       "count": 33,
@@ -4092,12 +4056,12 @@
       "last_crawled": "2026-12-07T14:45:44Z"
     },
     "EO": {
-      "count": 40,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "count": 39,
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "FE": {
-      "count": 3,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "count": 2,
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "IA": {
       "count": 8,
@@ -4109,7 +4073,7 @@
     },
     "IM": {
       "count": 2,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "IP": {
       "count": 21,
@@ -4149,7 +4113,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "last_crawled": "2026-12-08T12:51:56Z"
     },
     "PT": {
       "count": 0,
@@ -4172,9 +4136,9 @@
       "last_crawled": "2026-12-07T12:29:37Z"
     },
     "TH": {
-      "count": 36,
-      "last_crawled": "2026-12-07T11:01:40Z"
+      "count": 35,
+      "last_crawled": "2026-12-08T12:51:56Z"
     }
   },
-  "updated": "2026-12-08T11:37:29Z"
+  "updated": "2026-12-08T12:51:56Z"
 }
