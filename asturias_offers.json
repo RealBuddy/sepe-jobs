@@ -1,5 +1,5 @@
 {
-  "count": 455,
+  "count": 451,
   "failed_sectors": [],
   "offers": [
     {
@@ -694,15 +694,6 @@
       "sector": "SP",
       "title": "Limpiador/a de empresa (ref. 7488)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007488&ret=B"
-    },
-    {
-      "date": "16/11/2026",
-      "id": "032026007507",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Vendedor/a de muebles (ref.: 7507)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007507&ret=B"
     },
     {
       "date": "22/10/2026",
@@ -1552,15 +1543,6 @@
     },
     {
       "date": "16/11/2026",
-      "id": "032026008246",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Operario/a de lavandería (ref.: 8246)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008246&ret=B"
-    },
-    {
-      "date": "16/11/2026",
       "id": "032026008247",
       "municipio": "Aviles",
       "provincia": "Asturias",
@@ -1576,15 +1558,6 @@
       "sector": "EM",
       "title": "2 puestos de investigador/a en ingeniería de sistemas software para entornos clínicos. programa investigo asturias (ref.: 8248).",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008248&ret=B"
-    },
-    {
-      "date": "16/11/2026",
-      "id": "032026008249",
-      "municipio": "Villaviciosa",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Limpiador/a (ref.: 8249)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008249&ret=B"
     },
     {
       "date": "16/11/2026",
@@ -2188,15 +2161,6 @@
       "sector": "SA",
       "title": "Enfermero/a en residencia geriátrica (ref.8397)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008397&ret=B"
-    },
-    {
-      "date": "23/11/2026",
-      "id": "032026008398",
-      "municipio": "Langreo",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Agente inmobiliario (ref.:8398)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008398&ret=B"
     },
     {
       "date": "01/12/2026",
@@ -4101,7 +4065,7 @@
   "sectors": {
     "AA": {
       "count": 9,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "AO": {
       "count": 30,
@@ -4116,12 +4080,12 @@
       "last_crawled": "2026-12-07T11:01:40Z"
     },
     "CC": {
-      "count": 35,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "count": 33,
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "DO": {
       "count": 12,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "EM": {
       "count": 22,
@@ -4141,7 +4105,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "IM": {
       "count": 2,
@@ -4161,7 +4125,7 @@
     },
     "MD": {
       "count": 0,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "MN": {
       "count": 0,
@@ -4181,7 +4145,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "PC": {
       "count": 0,
@@ -4200,8 +4164,8 @@
       "last_crawled": "2026-12-07T12:29:37Z"
     },
     "SP": {
-      "count": 94,
-      "last_crawled": "2026-12-07T09:23:56Z"
+      "count": 92,
+      "last_crawled": "2026-12-08T11:37:29Z"
     },
     "TC": {
       "count": 24,
@@ -4212,5 +4176,5 @@
       "last_crawled": "2026-12-07T11:01:40Z"
     }
   },
-  "updated": "2026-12-07T14:45:44Z"
+  "updated": "2026-12-08T11:37:29Z"
 }
