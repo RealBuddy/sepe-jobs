@@ -3,7 +3,7 @@
 - **Профессия (ES):** Tecnico/a de contabilidad con discapacidad
 - **Оригинальное название:** Tecnico/a de contabilidad con discapacidad (ref.: 8071)
 - **Город:** Aviles (Asturias)
-- **Дата публикации:** 09/11/2026
+- **Дата публикации:** 09/12/2026
 - **ID оферты:** 032026008071
 
 ## 👉 Откликнуться на вакансию
