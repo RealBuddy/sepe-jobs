@@ -3,7 +3,7 @@
 - **Профессия (ES):** Soldador en taller de maquinaria agrícola
 - **Оригинальное название:** Soldador en taller de maquinaria agrícola (ref. 8563)
 - **Город:** Tineo (Asturias)
-- **Дата публикации:** 30/11/2026
+- **Дата публикации:** 09/12/2026
 - **ID оферты:** 032026008563
 
 ## 👉 Откликнуться на вакансию

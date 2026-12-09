@@ -3,7 +3,7 @@
 - **Профессия (ES):** Nueva difusión: 2 puestos de gerocultor/a
 - **Оригинальное название:** Nueva difusión: 2 puestos de gerocultor/a (ref.5819)
 - **Город:** Llanera (Asturias)
-- **Дата публикации:** 23/11/2026
+- **Дата публикации:** 09/12/2026
 - **ID оферты:** 032026005819
 
 ## 👉 Откликнуться на вакансию
