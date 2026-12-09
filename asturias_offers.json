@@ -1,7 +1,16 @@
 {
-  "count": 451,
+  "count": 452,
   "failed_sectors": [],
   "offers": [
+    {
+      "date": "09/12/2026",
+      "id": "032026000244",
+      "municipio": "Aviles",
+      "provincia": "Asturias",
+      "sector": "MT",
+      "title": "Operario/a con discapacidad (ref: 244)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026000244&ret=B"
+    },
     {
       "date": "04/12/2026",
       "id": "032026000248",
@@ -1101,15 +1110,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008055&ret=B"
     },
     {
-      "date": "20/11/2026",
-      "id": "032026008056",
-      "municipio": "Mieres",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Limpiador/a de cristales (ref. 8056)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008056&ret=B"
-    },
-    {
       "date": "09/11/2026",
       "id": "032026008060",
       "municipio": "Pravia",
@@ -1666,15 +1666,6 @@
       "sector": "EO",
       "title": "2 puestos de instalador/a de cubiertas (ref. 8289)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008289&ret=B"
-    },
-    {
-      "date": "17/11/2026",
-      "id": "032026008293",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Técnico/a prevención de riesgos laborales (ref.: 8293)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008293&ret=B"
     },
     {
       "date": "18/11/2026",
@@ -2449,15 +2440,6 @@
       "sector": "AO",
       "title": "2 puestos de jefe/a de equipo (ref.: 8471)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008471&ret=B"
-    },
-    {
-      "date": "25/11/2026",
-      "id": "032026008472",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "MO",
-      "title": "Operario/a montaje electrónico (ref: 8472)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008472&ret=B"
     },
     {
       "date": "25/11/2026",
@@ -3991,6 +3973,24 @@
     },
     {
       "date": "09/12/2026",
+      "id": "032026008700",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "Reparador/a de maquinaria (ref. 8700)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008700&ret=B"
+    },
+    {
+      "date": "09/12/2026",
+      "id": "032026008701",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Responsable de proyectos industriales (ref.: 8701)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008701&ret=B"
+    },
+    {
+      "date": "09/12/2026",
       "id": "032026008702",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -4060,6 +4060,15 @@
       "sector": "SA",
       "title": "2 gerocultores/as ref.:(8714 )",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008714&ret=B"
+    },
+    {
+      "date": "09/12/2026",
+      "id": "032026008716",
+      "municipio": "Cabranes",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "Técnico/a especialista en mantenimiento de hotel (torazo) (ref:8716)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008716&ret=B"
     }
   ],
   "sectors": {
@@ -4073,7 +4082,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "AU": {
       "count": 9,
@@ -4088,8 +4097,8 @@
       "last_crawled": "2026-12-08T11:37:29Z"
     },
     "EM": {
-      "count": 22,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "count": 21,
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "EO": {
       "count": 40,
@@ -4117,11 +4126,11 @@
     },
     "IQ": {
       "count": 7,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "MD": {
       "count": 0,
@@ -4132,16 +4141,16 @@
       "last_crawled": "2026-12-09T15:49:44Z"
     },
     "MO": {
-      "count": 7,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "count": 8,
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "MR": {
       "count": 15,
       "last_crawled": "2026-12-09T15:49:44Z"
     },
     "MT": {
-      "count": 1,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "count": 2,
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "PA": {
       "count": 0,
@@ -4153,7 +4162,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-08T15:13:21Z"
+      "last_crawled": "2026-12-09T17:41:04Z"
     },
     "SA": {
       "count": 84,
@@ -4176,5 +4185,5 @@
       "last_crawled": "2026-12-09T14:18:53Z"
     }
   },
-  "updated": "2026-12-09T15:49:44Z"
+  "updated": "2026-12-09T17:41:04Z"
 }
