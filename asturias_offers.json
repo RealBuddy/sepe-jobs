@@ -1,5 +1,5 @@
 {
-  "count": 461,
+  "count": 464,
   "failed_sectors": [],
   "offers": [
     {
@@ -505,15 +505,6 @@
       "sector": "SA",
       "title": "Fisioterapeuta (ref.:7159)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007159&ret=B"
-    },
-    {
-      "date": "26/11/2026",
-      "id": "032026007178",
-      "municipio": "Carreño",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Nueva difusión - delineante (ref. 7178)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007178&ret=B"
     },
     {
       "date": "02/12/2026",
@@ -3018,6 +3009,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008587&ret=B"
     },
     {
+      "date": "10/12/2026",
+      "id": "032026008588",
+      "municipio": "San martin del rey aurelio",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Programa investigo. especialista en desarrollo de materiales antimicrobianos (ref. 8588)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008588&ret=B"
+    },
+    {
       "date": "01/12/2026",
       "id": "032026008589",
       "municipio": "Coaña",
@@ -3097,15 +3097,6 @@
       "sector": "EO",
       "title": "1 oficial de obra civil (ref.8597)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008597&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008598",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Teleoperadores/as (ref.: 8598)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008598&ret=B"
     },
     {
       "date": "01/12/2026",
@@ -3873,6 +3864,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008709&ret=B"
     },
     {
+      "date": "10/12/2026",
+      "id": "032026008710",
+      "municipio": "Pravia",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "3 analistas programadores/as. programa investigo( ref. 8710)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008710&ret=B"
+    },
+    {
       "date": "09/12/2026",
       "id": "032026008711",
       "municipio": "Siero",
@@ -3991,12 +3991,30 @@
     },
     {
       "date": "10/12/2026",
+      "id": "032026008724",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Diseñador/a gráfico/a y multimedia (ref.: 8724) nuevos requisitos",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008724&ret=B"
+    },
+    {
+      "date": "10/12/2026",
       "id": "032026008725",
       "municipio": "Aviles",
       "provincia": "Asturias",
       "sector": "IP",
       "title": "Soldador/a mig/mag (ref: 8725)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008725&ret=B"
+    },
+    {
+      "date": "10/12/2026",
+      "id": "032026008726",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Asesor/a fiscal/contable (ref:8726)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008726&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -4060,6 +4078,15 @@
       "sector": "CC",
       "title": "1 repartidor/a ( ref. 8733 )",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008733&ret=B"
+    },
+    {
+      "date": "10/12/2026",
+      "id": "032026008734",
+      "municipio": "Parres",
+      "provincia": "Asturias",
+      "sector": "MT",
+      "title": "Operario/a de producción (encargadoa/a)(ref:8734)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008734&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -4163,7 +4190,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "AU": {
       "count": 8,
@@ -4178,8 +4205,8 @@
       "last_crawled": "2026-12-10T15:00:48Z"
     },
     "EM": {
-      "count": 21,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "count": 22,
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "EO": {
       "count": 40,
@@ -4206,12 +4233,12 @@
       "last_crawled": "2026-12-10T17:34:14Z"
     },
     "IQ": {
-      "count": 7,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "count": 8,
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "MD": {
       "count": 1,
@@ -4223,15 +4250,15 @@
     },
     "MO": {
       "count": 8,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "MR": {
       "count": 14,
       "last_crawled": "2026-12-10T17:34:14Z"
     },
     "MT": {
-      "count": 2,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "count": 3,
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "PA": {
       "count": 0,
@@ -4243,7 +4270,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-09T17:41:04Z"
+      "last_crawled": "2026-12-10T19:17:34Z"
     },
     "SA": {
       "count": 86,
@@ -4266,5 +4293,5 @@
       "last_crawled": "2026-12-10T16:25:08Z"
     }
   },
-  "updated": "2026-12-10T17:34:14Z"
+  "updated": "2026-12-10T19:17:34Z"
 }
