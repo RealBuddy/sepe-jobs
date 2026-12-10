@@ -1,7 +1,7 @@
-# Администратор отеля
+# Recepcionista de hotel(jefe de equipo)
 
-- **Профессия (ES):** Recepcionista de hotel
-- **Оригинальное название:** Recepcionista de hotel (ref. 8322)
+- **Профессия (ES):** Recepcionista de hotel(jefe de equipo)
+- **Оригинальное название:** Recepcionista de hotel(jefe de equipo) (ref. 8322)
 - **Город:** Cangas de onis (Asturias)
 - **Дата публикации:** 09/12/2026
 - **ID оферты:** 032026008322
