@@ -1,5 +1,5 @@
 {
-  "count": 480,
+  "count": 481,
   "failed_sectors": [],
   "offers": [
     {
@@ -370,15 +370,6 @@
       "sector": "SP",
       "title": "Limpiador/a para lugones (ref.: 6847)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006847&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026006873",
-      "municipio": "Morcin",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Empleado/a atención al cliente- retail (ref. 6873)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006873&ret=B"
     },
     {
       "date": "23/11/2026",
@@ -1344,15 +1335,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008219&ret=B"
     },
     {
-      "date": "16/11/2026",
-      "id": "032026008220",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Investigador/a en evaluación, seguridad y trazabilidad de sistemas ia para uso biomédico. programa investigo asturias (ref.: 8220)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008220&ret=B"
-    },
-    {
       "date": "10/12/2026",
       "id": "032026008224",
       "municipio": "Oviedo",
@@ -1399,15 +1381,6 @@
     },
     {
       "date": "16/11/2026",
-      "id": "032026008234",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Investigador/a en datos biomédicos y estructuración de conocimiento clínico. programa investigo asturias (ref.: 8234).",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008234&ret=B"
-    },
-    {
-      "date": "16/11/2026",
       "id": "032026008239",
       "municipio": "Llanes",
       "provincia": "Asturias",
@@ -1441,15 +1414,6 @@
       "sector": "TC",
       "title": "Conductor de camión (ref. 8244)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008244&ret=B"
-    },
-    {
-      "date": "16/11/2026",
-      "id": "032026008248",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "2 puestos de investigador/a en ingeniería de sistemas software para entornos clínicos. programa investigo asturias (ref.: 8248).",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008248&ret=B"
     },
     {
       "date": "16/11/2026",
@@ -4234,6 +4198,15 @@
     },
     {
       "date": "11/12/2026",
+      "id": "032026008761",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Programa investigo. investigador/a en microbiología aplicada a la revalorización de subproductos (ref. 8761)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008761&ret=B"
+    },
+    {
+      "date": "11/12/2026",
       "id": "032026008762",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -4261,6 +4234,24 @@
     },
     {
       "date": "11/12/2026",
+      "id": "032026008765",
+      "municipio": "Vegadeo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Administrativo/a contrato para la obtención de la práctica profesional (ref.8765)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008765&ret=B"
+    },
+    {
+      "date": "11/12/2026",
+      "id": "032026008766",
+      "municipio": "Navia",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "2 instaladores/as electricos/as oficial de primera(ref.:8766)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008766&ret=B"
+    },
+    {
+      "date": "11/12/2026",
       "id": "032026008767",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -4279,6 +4270,15 @@
     },
     {
       "date": "11/12/2026",
+      "id": "032026008769",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Técnico/a de apoyo (ref.: 8769)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008769&ret=B"
+    },
+    {
+      "date": "11/12/2026",
       "id": "032026008770",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -4294,6 +4294,15 @@
       "sector": "CC",
       "title": "Expendedor/a de combustible (ref. 8771)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008771&ret=B"
+    },
+    {
+      "date": "11/12/2026",
+      "id": "032026008772",
+      "municipio": "Carreño",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Delineante mecánico (ref.: 8772)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008772&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -4334,7 +4343,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "AU": {
       "count": 8,
@@ -4350,7 +4359,7 @@
     },
     "EM": {
       "count": 22,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "EO": {
       "count": 42,
@@ -4378,11 +4387,11 @@
     },
     "IQ": {
       "count": 8,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "MD": {
       "count": 1,
@@ -4393,8 +4402,8 @@
       "last_crawled": "2026-12-11T18:55:43Z"
     },
     "MO": {
-      "count": 8,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "count": 9,
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "MR": {
       "count": 15,
@@ -4402,7 +4411,7 @@
     },
     "MT": {
       "count": 3,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "PA": {
       "count": 0,
@@ -4414,7 +4423,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-10T19:17:34Z"
+      "last_crawled": "2026-12-11T20:31:09Z"
     },
     "SA": {
       "count": 87,
@@ -4437,5 +4446,5 @@
       "last_crawled": "2026-12-11T17:42:24Z"
     }
   },
-  "updated": "2026-12-11T18:55:43Z"
+  "updated": "2026-12-11T20:31:09Z"
 }
