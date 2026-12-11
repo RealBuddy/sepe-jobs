@@ -1,5 +1,5 @@
 {
-  "count": 479,
+  "count": 480,
   "failed_sectors": [],
   "offers": [
     {
@@ -336,15 +336,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006730&ret=B"
     },
     {
-      "date": "27/11/2026",
-      "id": "032026006746",
-      "municipio": "Mieres",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Gerocultor/a (ref.6746).",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006746&ret=B"
-    },
-    {
       "date": "18/09/2026",
       "id": "032026006757",
       "municipio": "Gijón",
@@ -363,13 +354,13 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006813&ret=B"
     },
     {
-      "date": "27/11/2026",
-      "id": "032026006839",
+      "date": "11/12/2026",
+      "id": "032026006843",
       "municipio": "Llanera",
       "provincia": "Asturias",
-      "sector": "TC",
-      "title": "nueva difusión: 2 conductores/as de cuba (ref. 6839 )",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006839&ret=B"
+      "sector": "SA",
+      "title": "Gerocultor/a (ref.: 6843) nueva difusion",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006843&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -586,15 +577,6 @@
       "sector": "DO",
       "title": "Docente para impartición del cp operaciones básicas de cocina (ref.: 7310) nueva difusion",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007310&ret=B"
-    },
-    {
-      "date": "05/11/2026",
-      "id": "032026007319",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "TC",
-      "title": "Conductor/a (ref.: 7319)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007319&ret=B"
     },
     {
       "date": "19/11/2026",
@@ -1254,12 +1236,12 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008174&ret=B"
     },
     {
-      "date": "27/11/2026",
+      "date": "11/12/2026",
       "id": "032026008188",
       "municipio": "Siero",
       "provincia": "Asturias",
       "sector": "SA",
-      "title": "2 puestos de gerocultor/a (ref 8188.)",
+      "title": "2 puestos de gerocultor/a (ref 8188)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008188&ret=B"
     },
     {
@@ -1344,12 +1326,12 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008215&ret=B"
     },
     {
-      "date": "16/11/2026",
+      "date": "11/12/2026",
       "id": "032026008217",
       "municipio": "Llanera",
       "provincia": "Asturias",
       "sector": "IA",
-      "title": "Responsable de calidad y seguridad en industria alimentaria (ref. 8217)",
+      "title": "Nueva difusión: responsable de calidad y seguridad en industria alimentaria (ref. 8217)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008217&ret=B"
     },
     {
@@ -1666,15 +1648,6 @@
       "sector": "CC",
       "title": "Agente inmobiliario - comercial captador/a (ref.8323)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008323&ret=B"
-    },
-    {
-      "date": "18/11/2026",
-      "id": "032026008325",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Operario/a de producción (ref: 8325)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008325&ret=B"
     },
     {
       "date": "18/11/2026",
@@ -2620,15 +2593,6 @@
       "sector": "SP",
       "title": "Tecnico/a en integracion social (ref.: 8533)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008533&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026008535",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Gerocultor/a (ref: 8535)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008535&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -4134,6 +4098,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008745&ret=B"
     },
     {
+      "date": "11/12/2026",
+      "id": "032026008746",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "Gerocultor/a (ref.: 8746)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008746&ret=B"
+    },
+    {
       "date": "10/12/2026",
       "id": "032026008747",
       "municipio": "Candamo",
@@ -4177,6 +4150,15 @@
       "sector": "TH",
       "title": "Ayudante de cocina (ref. 8751)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008751&ret=B"
+    },
+    {
+      "date": "11/12/2026",
+      "id": "032026008752",
+      "municipio": "Mieres",
+      "provincia": "Asturias",
+      "sector": "TC",
+      "title": "Auxiliar de asistencia a viajeros/as con movilidad reducida (ref.: 8752)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008752&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -4279,6 +4261,33 @@
     },
     {
       "date": "11/12/2026",
+      "id": "032026008767",
+      "municipio": "Llanera",
+      "provincia": "Asturias",
+      "sector": "IA",
+      "title": "Operario/a de produccion (ref.:8767)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008767&ret=B"
+    },
+    {
+      "date": "11/12/2026",
+      "id": "032026008768",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "Enfermero/a (ref.: 8768)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008768&ret=B"
+    },
+    {
+      "date": "11/12/2026",
+      "id": "032026008770",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "MR",
+      "title": "Electromecánico/a industrial (ref.: 8770)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008770&ret=B"
+    },
+    {
+      "date": "11/12/2026",
       "id": "032026008771",
       "municipio": "Oviedo",
       "provincia": "Asturias",
@@ -4352,8 +4361,8 @@
       "last_crawled": "2026-12-11T17:42:24Z"
     },
     "IA": {
-      "count": 9,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "count": 10,
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "IG": {
       "count": 0,
@@ -4364,8 +4373,8 @@
       "last_crawled": "2026-12-11T17:42:24Z"
     },
     "IP": {
-      "count": 18,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "count": 17,
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "IQ": {
       "count": 8,
@@ -4381,15 +4390,15 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "MO": {
       "count": 8,
       "last_crawled": "2026-12-10T19:17:34Z"
     },
     "MR": {
-      "count": 14,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "count": 15,
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "MT": {
       "count": 3,
@@ -4408,25 +4417,25 @@
       "last_crawled": "2026-12-10T19:17:34Z"
     },
     "SA": {
-      "count": 86,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "count": 87,
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "SF": {
       "count": 0,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "SP": {
       "count": 101,
       "last_crawled": "2026-12-11T16:02:10Z"
     },
     "TC": {
-      "count": 26,
-      "last_crawled": "2026-12-10T17:34:14Z"
+      "count": 25,
+      "last_crawled": "2026-12-11T18:55:43Z"
     },
     "TH": {
       "count": 44,
       "last_crawled": "2026-12-11T17:42:24Z"
     }
   },
-  "updated": "2026-12-11T17:42:24Z"
+  "updated": "2026-12-11T18:55:43Z"
 }
