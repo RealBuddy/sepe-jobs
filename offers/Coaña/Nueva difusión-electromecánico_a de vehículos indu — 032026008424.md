@@ -1,9 +1,9 @@
-# Electromecánico/a de vehículos industriales
+# Nueva difusión-electromecánico/a de vehículos industriales
 
-- **Профессия (ES):** Electromecánico/a de vehículos industriales
-- **Оригинальное название:** Electromecánico/a de vehículos industriales (ref.:8424)
+- **Профессия (ES):** Nueva difusión-electromecánico/a de vehículos industriales
+- **Оригинальное название:** Nueva difusión-electromecánico/a de vehículos industriales (ref.:8424)
 - **Город:** Coaña (Asturias)
-- **Дата публикации:** 23/11/2026
+- **Дата публикации:** 11/12/2026
 - **ID оферты:** 032026008424
 
 ## 👉 Откликнуться на вакансию
