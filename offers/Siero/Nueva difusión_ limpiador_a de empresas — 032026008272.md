@@ -1,9 +1,9 @@
-# Limpiador/a de empresas
+# Nueva difusión: limpiador/a de empresas
 
-- **Профессия (ES):** Limpiador/a de empresas
-- **Оригинальное название:** Limpiador/a de empresas (ref.8272)
+- **Профессия (ES):** Nueva difusión: limpiador/a de empresas
+- **Оригинальное название:** Nueva difusión: limpiador/a de empresas (ref. 8272)
 - **Город:** Siero (Asturias)
-- **Дата публикации:** 17/11/2026
+- **Дата публикации:** 11/12/2026
 - **ID оферты:** 032026008272
 
 ## 👉 Откликнуться на вакансию
