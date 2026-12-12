@@ -1,5 +1,5 @@
 {
-  "count": 469,
+  "count": 459,
   "failed_sectors": [],
   "offers": [
     {
@@ -768,15 +768,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007680&ret=B"
     },
     {
-      "date": "26/11/2026",
-      "id": "032026007700",
-      "municipio": "Onis",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "2 puestos de peones de obras públicas ayto. de onís (ref-7700)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007700&ret=B"
-    },
-    {
       "date": "09/12/2026",
       "id": "032026007705",
       "municipio": "Siero",
@@ -1147,15 +1138,6 @@
     },
     {
       "date": "12/11/2026",
-      "id": "032026008144",
-      "municipio": "Noreña",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Camarero/a (ref. 8144)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008144&ret=B"
-    },
-    {
-      "date": "12/11/2026",
       "id": "032026008147",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -1279,15 +1261,6 @@
       "sector": "SP",
       "title": "2 ayudantes de oficios varios (rf.8213)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008213&ret=B"
-    },
-    {
-      "date": "30/11/2026",
-      "id": "032026008215",
-      "municipio": "Sobrescobio",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "ampliacion de plazo administrativo/a - contrato formativo obtención práctica profesional - ayto. sobrescobio (ref:8215)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008215&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -1498,15 +1471,6 @@
     },
     {
       "date": "18/11/2026",
-      "id": "032026008300",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "FE",
-      "title": "Tco/a. de desarrollo electrónico y sistemas embebidos para robótica asistencial. programa investigo asturias (ref.: 8300).",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008300&ret=B"
-    },
-    {
-      "date": "18/11/2026",
       "id": "032026008303",
       "municipio": "Aviles",
       "provincia": "Asturias",
@@ -1531,15 +1495,6 @@
       "sector": "AU",
       "title": "Mecánico/a de vehículos de motor (ref.: 8307)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008307&ret=B"
-    },
-    {
-      "date": "02/12/2026",
-      "id": "032026008311",
-      "municipio": "las",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Nueva difusión - arquitecto/a técnico/a de apoyo a oficina técnica - contrato en prácticas. ayuntamiento las regueras (ref. 8311)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008311&ret=B"
     },
     {
       "date": "18/11/2026",
@@ -1801,15 +1756,6 @@
       "sector": "SA",
       "title": "Gerocultor/a (ref. 8378)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008378&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008380",
-      "municipio": "Amieva",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "3 peones/as servicios múltiples-plan local de empleo/itinerarios integrados activación ámbito local-ayto. amieva (ref. 8380)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008380&ret=B"
     },
     {
       "date": "20/11/2026",
@@ -2272,24 +2218,6 @@
     },
     {
       "date": "26/11/2026",
-      "id": "032026008504",
-      "municipio": "Ibias",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Técnico/a administrativo/a contrato en prácticas del ayuntamiento de ibias (ref. 8504)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008504&ret=B"
-    },
-    {
-      "date": "26/11/2026",
-      "id": "032026008505",
-      "municipio": "Ibias",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "2 peones de obras públicas plan de empleo del ayuntamiento de ibias (ref.: 8505)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008505&ret=B"
-    },
-    {
-      "date": "26/11/2026",
       "id": "032026008506",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -2380,15 +2308,6 @@
     },
     {
       "date": "27/11/2026",
-      "id": "032026008519",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "2 puestos de albañil oficial primera (ref.: 8519)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008519&ret=B"
-    },
-    {
-      "date": "27/11/2026",
       "id": "032026008523",
       "municipio": "Mieres",
       "provincia": "Asturias",
@@ -2458,15 +2377,6 @@
       "sector": "MR",
       "title": "Electromecánico edar oficial 1ª (ref. 8532)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008532&ret=B"
-    },
-    {
-      "date": "30/11/2026",
-      "id": "032026008539",
-      "municipio": "las",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Fontanero/a (ref.8539)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008539&ret=B"
     },
     {
       "date": "03/12/2026",
@@ -4230,8 +4140,8 @@
       "last_crawled": "2026-12-12T15:19:50Z"
     },
     "AO": {
-      "count": 27,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "count": 25,
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "AR": {
       "count": 0,
@@ -4239,7 +4149,7 @@
     },
     "AU": {
       "count": 8,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "CC": {
       "count": 36,
@@ -4254,12 +4164,12 @@
       "last_crawled": "2026-12-11T20:31:09Z"
     },
     "EO": {
-      "count": 42,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "count": 36,
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "FE": {
-      "count": 2,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "count": 1,
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "IA": {
       "count": 10,
@@ -4271,7 +4181,7 @@
     },
     "IM": {
       "count": 3,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "IP": {
       "count": 17,
@@ -4311,7 +4221,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "last_crawled": "2026-12-12T16:33:53Z"
     },
     "PT": {
       "count": 0,
@@ -4334,9 +4244,9 @@
       "last_crawled": "2026-12-11T18:55:43Z"
     },
     "TH": {
-      "count": 44,
-      "last_crawled": "2026-12-11T17:42:24Z"
+      "count": 43,
+      "last_crawled": "2026-12-12T16:33:53Z"
     }
   },
-  "updated": "2026-12-12T15:19:50Z"
+  "updated": "2026-12-12T16:33:53Z"
 }
