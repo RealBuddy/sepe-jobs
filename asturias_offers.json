@@ -1,5 +1,5 @@
 {
-  "count": 459,
+  "count": 455,
   "failed_sectors": [],
   "offers": [
     {
@@ -298,15 +298,6 @@
       "sector": "TC",
       "title": "Mecánico/a naval (ref: 6668)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006668&ret=B"
-    },
-    {
-      "date": "19/11/2026",
-      "id": "032026006709",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Fisioterapeuta (ref.: 6709)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006709&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -1083,15 +1074,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008087&ret=B"
     },
     {
-      "date": "10/11/2026",
-      "id": "032026008108",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "MR",
-      "title": "Tecnico/a de mantenimiento y reparación (ref: 8108)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008108&ret=B"
-    },
-    {
       "date": "11/11/2026",
       "id": "032026008109",
       "municipio": "Llanera",
@@ -1153,15 +1135,6 @@
       "sector": "SA",
       "title": "Gerocultor/a (ref:8149)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008149&ret=B"
-    },
-    {
-      "date": "12/11/2026",
-      "id": "032026008150",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Higienista bucodental (ref.8150)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008150&ret=B"
     },
     {
       "date": "12/11/2026",
@@ -1990,15 +1963,6 @@
       "sector": "SP",
       "title": "Personal de limpieza con discapacidad (ref. 8444)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008444&ret=B"
-    },
-    {
-      "date": "24/11/2026",
-      "id": "032026008445",
-      "municipio": "Langreo",
-      "provincia": "Asturias",
-      "sector": "MR",
-      "title": "Mecánico/a de vehículos y maquinaria (ref.: 8445)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008445&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -4173,7 +4137,7 @@
     },
     "IA": {
       "count": 10,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "IG": {
       "count": 0,
@@ -4185,7 +4149,7 @@
     },
     "IP": {
       "count": 17,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "IQ": {
       "count": 8,
@@ -4201,15 +4165,15 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "MO": {
       "count": 9,
       "last_crawled": "2026-12-11T20:31:09Z"
     },
     "MR": {
-      "count": 15,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "count": 13,
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "MT": {
       "count": 3,
@@ -4228,12 +4192,12 @@
       "last_crawled": "2026-12-11T20:31:09Z"
     },
     "SA": {
-      "count": 87,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "count": 85,
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "SF": {
       "count": 0,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "SP": {
       "count": 92,
@@ -4241,12 +4205,12 @@
     },
     "TC": {
       "count": 25,
-      "last_crawled": "2026-12-11T18:55:43Z"
+      "last_crawled": "2026-12-12T17:36:37Z"
     },
     "TH": {
       "count": 43,
       "last_crawled": "2026-12-12T16:33:53Z"
     }
   },
-  "updated": "2026-12-12T16:33:53Z"
+  "updated": "2026-12-12T17:36:37Z"
 }
