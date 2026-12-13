@@ -1,5 +1,5 @@
 {
-  "count": 451,
+  "count": 448,
   "failed_sectors": [],
   "offers": [
     {
@@ -109,24 +109,6 @@
       "sector": "CC",
       "title": "Dependiente de panadería (ref. 5201)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005201&ret=B"
-    },
-    {
-      "date": "13/11/2026",
-      "id": "032026005279",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "nueva difusión enfermero/a (ref. 5279)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005279&ret=B"
-    },
-    {
-      "date": "13/11/2026",
-      "id": "032026005282",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "nueva difusión fisioterapeuta (ref. 5282)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026005282&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -1324,15 +1306,6 @@
       "sector": "TC",
       "title": "Conductor de camión (ref. 8244)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008244&ret=B"
-    },
-    {
-      "date": "16/11/2026",
-      "id": "032026008253",
-      "municipio": "Morcin",
-      "provincia": "Asturias",
-      "sector": "TC",
-      "title": "Conductor/a camión (ref: 8253)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008253&ret=B"
     },
     {
       "date": "16/11/2026",
@@ -4101,7 +4074,7 @@
     },
     "IA": {
       "count": 10,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "IG": {
       "count": 0,
@@ -4113,7 +4086,7 @@
     },
     "IP": {
       "count": 17,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "IQ": {
       "count": 8,
@@ -4129,7 +4102,7 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "MO": {
       "count": 8,
@@ -4137,7 +4110,7 @@
     },
     "MR": {
       "count": 13,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "MT": {
       "count": 2,
@@ -4156,25 +4129,25 @@
       "last_crawled": "2026-12-12T19:19:51Z"
     },
     "SA": {
-      "count": 85,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "count": 83,
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "SF": {
       "count": 0,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "SP": {
       "count": 92,
       "last_crawled": "2026-12-13T14:06:23Z"
     },
     "TC": {
-      "count": 25,
-      "last_crawled": "2026-12-12T17:36:37Z"
+      "count": 24,
+      "last_crawled": "2026-12-13T16:55:39Z"
     },
     "TH": {
       "count": 43,
       "last_crawled": "2026-12-13T15:36:08Z"
     }
   },
-  "updated": "2026-12-13T15:36:08Z"
+  "updated": "2026-12-13T16:55:39Z"
 }
