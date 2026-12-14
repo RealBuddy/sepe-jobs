@@ -1,5 +1,5 @@
 {
-  "count": 464,
+  "count": 465,
   "failed_sectors": [],
   "offers": [
     {
@@ -849,7 +849,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007752&ret=B"
     },
     {
-      "date": "30/11/2026",
+      "date": "14/12/2026",
       "id": "032026007792",
       "municipio": "Carreño",
       "provincia": "Asturias",
@@ -1682,7 +1682,7 @@
       "municipio": "Langreo",
       "provincia": "Asturias",
       "sector": "EM",
-      "title": "Graduado/a en ingeniería - programa investigo- (ref.: 8383)",
+      "title": "ampliación plazo graduado/a en ingeniería - programa investigo- (ref.: 8383)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008383&ret=B"
     },
     {
@@ -4009,6 +4009,15 @@
     },
     {
       "date": "14/12/2026",
+      "id": "032026008781",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Técnico/a de digitalización e implantación erp (ref: 8781)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008781&ret=B"
+    },
+    {
+      "date": "14/12/2026",
       "id": "032026008782",
       "municipio": "Valdes",
       "provincia": "Asturias",
@@ -4190,7 +4199,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "AU": {
       "count": 8,
@@ -4205,8 +4214,8 @@
       "last_crawled": "2026-12-14T15:14:00Z"
     },
     "EM": {
-      "count": 20,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "count": 21,
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "EO": {
       "count": 37,
@@ -4234,11 +4243,11 @@
     },
     "IQ": {
       "count": 8,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "IT": {
       "count": 0,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "MD": {
       "count": 1,
@@ -4250,7 +4259,7 @@
     },
     "MO": {
       "count": 7,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "MR": {
       "count": 15,
@@ -4258,7 +4267,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "PA": {
       "count": 0,
@@ -4270,7 +4279,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-13T18:52:34Z"
+      "last_crawled": "2026-12-14T20:28:53Z"
     },
     "SA": {
       "count": 87,
@@ -4293,5 +4302,5 @@
       "last_crawled": "2026-12-14T16:54:54Z"
     }
   },
-  "updated": "2026-12-14T18:18:10Z"
+  "updated": "2026-12-14T20:28:53Z"
 }

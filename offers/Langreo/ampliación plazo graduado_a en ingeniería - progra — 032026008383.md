@@ -1,7 +1,7 @@
-# Graduado/a en ingeniería - programa investigo
+# ampliación plazo graduado/a en ingeniería - programa investigo
 
-- **Профессия (ES):** Graduado/a en ingeniería - programa investigo
-- **Оригинальное название:** Graduado/a en ingeniería - programa investigo- (ref.: 8383)
+- **Профессия (ES):** ampliación plazo graduado/a en ingeniería - programa investigo
+- **Оригинальное название:** ampliación plazo graduado/a en ingeniería - programa investigo- (ref.: 8383)
 - **Город:** Langreo (Asturias)
 - **Дата публикации:** 20/11/2026
 - **ID оферты:** 032026008383
