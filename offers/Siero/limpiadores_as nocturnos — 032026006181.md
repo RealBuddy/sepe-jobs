@@ -1,9 +1,9 @@
 # limpiadores/as nocturnos
 
 - **Профессия (ES):** limpiadores/as nocturnos
-- **Оригинальное название:** 3 limpiadores/as nocturnos (ref. 6181)
+- **Оригинальное название:** 2 limpiadores/as nocturnos (ref. 6181)
 - **Город:** Siero (Asturias)
-- **Дата публикации:** 02/12/2026
+- **Дата публикации:** 15/12/2026
 - **ID оферты:** 032026006181
 
 ## 👉 Откликнуться на вакансию
