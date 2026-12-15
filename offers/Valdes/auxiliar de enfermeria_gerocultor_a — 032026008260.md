@@ -3,7 +3,7 @@
 - **Профессия (ES):** auxiliar de enfermeria/gerocultor/a
 - **Оригинальное название:** 2 puestos de auxiliar de enfermeria/gerocultor/a (ref.8260)
 - **Город:** Valdes (Asturias)
-- **Дата публикации:** 17/11/2026
+- **Дата публикации:** 15/12/2026
 - **ID оферты:** 032026008260
 
 ## 👉 Откликнуться на вакансию
