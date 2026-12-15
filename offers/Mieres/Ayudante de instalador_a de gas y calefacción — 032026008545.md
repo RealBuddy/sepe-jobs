@@ -3,7 +3,7 @@
 - **Профессия (ES):** Ayudante de instalador/a de gas y calefacción
 - **Оригинальное название:** Ayudante de instalador/a de gas y calefacción (ref.: 8545)
 - **Город:** Mieres (Asturias)
-- **Дата публикации:** 27/11/2026
+- **Дата публикации:** 15/12/2026
 - **ID оферты:** 032026008545
 
 ## 👉 Откликнуться на вакансию
