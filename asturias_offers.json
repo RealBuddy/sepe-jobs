@@ -1,5 +1,5 @@
 {
-  "count": 442,
+  "count": 444,
   "failed_sectors": [],
   "offers": [
     {
@@ -244,6 +244,15 @@
       "sector": "SA",
       "title": "Higienista dental, vegadeo y navia (ref. 6622) nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006622&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026006634",
+      "municipio": "Grado",
+      "provincia": "Asturias",
+      "sector": "CC",
+      "title": "nueva difusión . dependiente/a de comercio (ref.6634)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006634&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -543,7 +552,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007444&ret=B"
     },
     {
-      "date": "17/11/2026",
+      "date": "16/12/2026",
       "id": "032026007453",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -849,15 +858,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007926&ret=B"
     },
     {
-      "date": "18/11/2026",
-      "id": "032026007932",
-      "municipio": "Aller",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Limpiador/a (ref:7932)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007932&ret=B"
-    },
-    {
       "date": "03/11/2026",
       "id": "032026007938",
       "municipio": "Gijón",
@@ -1137,15 +1137,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008211&ret=B"
     },
     {
-      "date": "16/11/2026",
-      "id": "032026008213",
-      "municipio": "Villaviciosa",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "2 ayudantes de oficios varios (rf.8213)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008213&ret=B"
-    },
-    {
       "date": "14/12/2026",
       "id": "032026008215",
       "municipio": "Sobrescobio",
@@ -1209,22 +1200,13 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008231&ret=B"
     },
     {
-      "date": "16/11/2026",
+      "date": "16/12/2026",
       "id": "032026008240",
       "municipio": "Gijón",
       "provincia": "Asturias",
       "sector": "CC",
       "title": "Operario/a de expediciones. oficial de 3ª (ref.: 8240)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008240&ret=B"
-    },
-    {
-      "date": "18/11/2026",
-      "id": "032026008241",
-      "municipio": "Valdes",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Profesional para departamento de terapia (ref.8241)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008241&ret=B"
     },
     {
       "date": "16/11/2026",
@@ -1234,6 +1216,15 @@
       "sector": "TC",
       "title": "Conductor de camión (ref. 8244)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008244&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008250",
+      "municipio": "Aviles",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Auxiliar de ayuda a domicilio (ref: 8250)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008250&ret=B"
     },
     {
       "date": "16/11/2026",
@@ -1596,6 +1587,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008400&ret=B"
     },
     {
+      "date": "16/12/2026",
+      "id": "032026008405",
+      "municipio": "Ribera de arriba",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "nueva difusión: educador/a deportivo/a - contrato formativo para la obtención de la práct. profesional (ref. 8405)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008405&ret=B"
+    },
+    {
       "date": "23/11/2026",
       "id": "032026008409",
       "municipio": "Siero",
@@ -1603,15 +1603,6 @@
       "sector": "SP",
       "title": "Personal de limpieza (ref. 8409)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008409&ret=B"
-    },
-    {
-      "date": "23/11/2026",
-      "id": "032026008411",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Tecnólogo/a de geomática- programa investigo (ref.8411)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008411&ret=B"
     },
     {
       "date": "23/11/2026",
@@ -1864,15 +1855,6 @@
       "sector": "IP",
       "title": "Calderero/a (ref. 8506)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008506&ret=B"
-    },
-    {
-      "date": "26/11/2026",
-      "id": "032026008509",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "AA",
-      "title": "2 tractoristas (ref.:8509)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008509&ret=B"
     },
     {
       "date": "26/11/2026",
@@ -2188,24 +2170,6 @@
       "sector": "CC",
       "title": "Dependiente/a de pescadería (ref.:8582)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008582&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008583",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Limpiador/a (ref.: 8583)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008583&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008585",
-      "municipio": "Belmonte de miranda",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Limpiador/a (ref:8585)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008585&ret=B"
     },
     {
       "date": "01/12/2026",
@@ -2568,12 +2532,12 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008650&ret=B"
     },
     {
-      "date": "03/12/2026",
+      "date": "16/12/2026",
       "id": "032026008651",
       "municipio": "Oviedo",
       "provincia": "Asturias",
       "sector": "SP",
-      "title": "Limpiador/a (ref:6851)",
+      "title": "Limpiador/a (ref:8651)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008651&ret=B"
     },
     {
@@ -2584,15 +2548,6 @@
       "sector": "SP",
       "title": "Tasoc ref.:(8653)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008653&ret=B"
-    },
-    {
-      "date": "03/12/2026",
-      "id": "032026008654",
-      "municipio": "Ribera de arriba",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Expendedor/a de combustible (ref.: 8564)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008654&ret=B"
     },
     {
       "date": "03/12/2026",
@@ -2692,15 +2647,6 @@
       "sector": "EO",
       "title": "2 peones/as de servicios múltiples. plan local de empleo (ref.8672) redifusión!!",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008672&ret=B"
-    },
-    {
-      "date": "04/12/2026",
-      "id": "032026008674",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Monitor/a deportivo de actividades dirigidas ref.:(8674)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008674&ret=B"
     },
     {
       "date": "09/12/2026",
@@ -3151,15 +3097,6 @@
       "sector": "SP",
       "title": "Auxiliar de ayuda a domicilio (ref.: 8739)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008739&ret=B"
-    },
-    {
-      "date": "10/12/2026",
-      "id": "032026008740",
-      "municipio": "Salas",
-      "provincia": "Asturias",
-      "sector": "AA",
-      "title": "Técnico/a forestal. contrato formativo para la obtención de la práctica profesional. ayto de salas (ref. 8740).",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008740&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -3846,6 +3783,24 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008828&ret=B"
     },
     {
+      "date": "16/12/2026",
+      "id": "032026008829",
+      "municipio": "Aviles",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Grado en derecho (ref: 8829)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008829&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008830",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Científico/a de datos (ref.: 8830)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008830&ret=B"
+    },
+    {
       "date": "15/12/2026",
       "id": "032026008831",
       "municipio": "Aviles",
@@ -3979,12 +3934,75 @@
       "sector": "TH",
       "title": "Cocinero/a (ref. 8847)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008847&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008850",
+      "municipio": "Cangas de onis",
+      "provincia": "Asturias",
+      "sector": "MD",
+      "title": "Carpintero/a de madera (ref.8850)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008850&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008852",
+      "municipio": "Cangas del narcea",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Monitor/a de canto (ref. 8852)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008852&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008856",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Monitor/a de actividades cuerpo-mente (ref: 8856)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008856&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008857",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "CC",
+      "title": "Dependiente/a de pescadería en oviedo (ref. 8857)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008857&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008858",
+      "municipio": "Mieres",
+      "provincia": "Asturias",
+      "sector": "CC",
+      "title": "Dependiente/a de pescadería en mieres(ref. 8858)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008858&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008859",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "AA",
+      "title": "Operario/a agropecuario/a (ref.: 8859)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008859&ret=B"
+    },
+    {
+      "date": "16/12/2026",
+      "id": "032026008860",
+      "municipio": "Carreño",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Peones/as especialistas en limpieza industrial (ref: 8860)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008860&ret=B"
     }
   ],
   "sectors": {
     "AA": {
-      "count": 7,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "count": 6,
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "AO": {
       "count": 34,
@@ -3999,12 +4017,12 @@
       "last_crawled": "2026-12-15T21:15:12Z"
     },
     "CC": {
-      "count": 36,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "count": 38,
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "DO": {
-      "count": 11,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "count": 12,
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "EM": {
       "count": 1,
@@ -4024,7 +4042,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "IM": {
       "count": 3,
@@ -4043,8 +4061,8 @@
       "last_crawled": "2026-12-16T00:02:51Z"
     },
     "MD": {
-      "count": 1,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "count": 2,
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "MN": {
       "count": 0,
@@ -4064,7 +4082,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "PC": {
       "count": 0,
@@ -4083,8 +4101,8 @@
       "last_crawled": "2026-12-15T22:29:20Z"
     },
     "SP": {
-      "count": 96,
-      "last_crawled": "2026-12-15T19:59:33Z"
+      "count": 95,
+      "last_crawled": "2026-12-16T12:03:40Z"
     },
     "TC": {
       "count": 24,
@@ -4095,5 +4113,5 @@
       "last_crawled": "2026-12-15T21:15:12Z"
     }
   },
-  "updated": "2026-12-16T00:02:51Z"
+  "updated": "2026-12-16T12:03:40Z"
 }
