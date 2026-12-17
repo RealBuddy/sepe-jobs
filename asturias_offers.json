@@ -1,5 +1,5 @@
 {
-  "count": 464,
+  "count": 463,
   "failed_sectors": [],
   "offers": [
     {
@@ -1606,15 +1606,6 @@
     },
     {
       "date": "03/12/2026",
-      "id": "032026008414",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Técnico/a de calidad para metal (ref. 8414)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008414&ret=B"
-    },
-    {
-      "date": "03/12/2026",
       "id": "032026008415",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -2494,15 +2485,6 @@
       "sector": "SP",
       "title": "Ayudante de oficios varios (ref.8660)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008660&ret=B"
-    },
-    {
-      "date": "04/12/2026",
-      "id": "032026008662",
-      "municipio": "Carreño",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Ingeniero/a de procesos de tecnología de fabricación (ref.: 8662)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008662&ret=B"
     },
     {
       "date": "04/12/2026",
@@ -4177,6 +4159,15 @@
       "sector": "SP",
       "title": "Cuidador/a personas con discapacidad (ref.:8871)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008871&ret=B"
+    },
+    {
+      "date": "17/12/2026",
+      "id": "032026008888",
+      "municipio": "Sariego",
+      "provincia": "Asturias",
+      "sector": "IT",
+      "title": "Operario/a de corte y armado (ref.8888)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008888&ret=B"
     }
   ],
   "sectors": {
@@ -4190,7 +4181,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "AU": {
       "count": 8,
@@ -4205,8 +4196,8 @@
       "last_crawled": "2026-12-17T06:51:49Z"
     },
     "EM": {
-      "count": 21,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "count": 20,
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "EO": {
       "count": 34,
@@ -4233,12 +4224,12 @@
       "last_crawled": "2026-12-16T13:53:20Z"
     },
     "IQ": {
-      "count": 8,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "count": 7,
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "IT": {
-      "count": 0,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "count": 1,
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "MD": {
       "count": 2,
@@ -4250,7 +4241,7 @@
     },
     "MO": {
       "count": 10,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "MR": {
       "count": 15,
@@ -4258,7 +4249,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "PA": {
       "count": 0,
@@ -4270,7 +4261,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-16T15:07:40Z"
+      "last_crawled": "2026-12-17T10:48:21Z"
     },
     "SA": {
       "count": 84,
@@ -4293,5 +4284,5 @@
       "last_crawled": "2026-12-17T08:05:50Z"
     }
   },
-  "updated": "2026-12-17T08:05:50Z"
+  "updated": "2026-12-17T10:48:21Z"
 }
