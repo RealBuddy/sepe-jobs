@@ -1,5 +1,5 @@
 {
-  "count": 467,
+  "count": 464,
   "failed_sectors": [],
   "offers": [
     {
@@ -975,15 +975,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008037&ret=B"
     },
     {
-      "date": "20/11/2026",
-      "id": "032026008044",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Limpiador/a office (ref. 8044)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008044&ret=B"
-    },
-    {
       "date": "10/11/2026",
       "id": "032026008045",
       "municipio": "Oviedo",
@@ -1216,15 +1207,6 @@
       "sector": "IA",
       "title": "Nueva difusión: responsable de calidad y seguridad en industria alimentaria (ref. 8217)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008217&ret=B"
-    },
-    {
-      "date": "02/12/2026",
-      "id": "032026008219",
-      "municipio": "Morcin",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Administrativo/a (ref. 8219)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008219&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -1965,6 +1947,24 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008532&ret=B"
     },
     {
+      "date": "17/12/2026",
+      "id": "032026008534",
+      "municipio": "Ponga",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "1 oficial albañilería-plan local de empleo/itiner.integr.activ. en el ámbito local-ayto.de ponga (ref. 8534)-nueva difusión",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008534&ret=B"
+    },
+    {
+      "date": "17/12/2026",
+      "id": "032026008537",
+      "municipio": "Ponga",
+      "provincia": "Asturias",
+      "sector": "AO",
+      "title": "1 aux. administrativo/a. contrato formativo adquisición práctica profesional. ayto de ponga (ref.8537)nueva difusion",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008537&ret=B"
+    },
+    {
       "date": "01/12/2026",
       "id": "032026008541",
       "municipio": "Oviedo",
@@ -2272,15 +2272,6 @@
     },
     {
       "date": "01/12/2026",
-      "id": "032026008597",
-      "municipio": "Cangas del narcea",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "1 oficial de obra civil (ref.8597)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008597&ret=B"
-    },
-    {
-      "date": "01/12/2026",
       "id": "032026008599",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -2314,15 +2305,6 @@
       "sector": "SP",
       "title": "2 personal de limpieza (ref.8603)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008603&ret=B"
-    },
-    {
-      "date": "03/12/2026",
-      "id": "032026008605",
-      "municipio": "Tineo",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "4 peones/as de servicios múltiples. plan de empleo del ayuntamiento de tineo. (ref:8605)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008605&ret=B"
     },
     {
       "date": "02/12/2026",
@@ -2395,15 +2377,6 @@
       "sector": "SP",
       "title": "1 educador/a (ref. 8628)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008628&ret=B"
-    },
-    {
-      "date": "04/12/2026",
-      "id": "032026008629",
-      "municipio": "Amieva",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Aparejador/a contrato formativo adquisición práctica profesional. ayto. de amieva (ref.8629)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008629&ret=B"
     },
     {
       "date": "03/12/2026",
@@ -2845,15 +2818,6 @@
       "sector": "EO",
       "title": "Peón servicios múltiples. plan local de empleo (ref.8705)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008705&ret=B"
-    },
-    {
-      "date": "10/12/2026",
-      "id": "032026008706",
-      "municipio": "Cangas de onis",
-      "provincia": "Asturias",
-      "sector": "AO",
-      "title": "Administrativo/a contrato formativo para la obtención de la práctica profesional. ayto. de cangas de onís (ref.8706)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008706&ret=B"
     },
     {
       "date": "09/12/2026",
@@ -4062,6 +4026,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008852&ret=B"
     },
     {
+      "date": "17/12/2026",
+      "id": "032026008853",
+      "municipio": "las",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "Técnico/a de apoyo a oficina técnica municipal. plan de empleo contrato formativo.(ref.8853)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008853&ret=B"
+    },
+    {
       "date": "16/12/2026",
       "id": "032026008854",
       "municipio": "Gijón",
@@ -4212,8 +4185,8 @@
       "last_crawled": "2026-12-17T06:51:49Z"
     },
     "AO": {
-      "count": 32,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "count": 31,
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "AR": {
       "count": 0,
@@ -4221,7 +4194,7 @@
     },
     "AU": {
       "count": 8,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "CC": {
       "count": 34,
@@ -4236,12 +4209,12 @@
       "last_crawled": "2026-12-16T15:07:40Z"
     },
     "EO": {
-      "count": 35,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "count": 34,
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "FE": {
       "count": 2,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "IA": {
       "count": 11,
@@ -4253,7 +4226,7 @@
     },
     "IM": {
       "count": 3,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "IP": {
       "count": 20,
@@ -4293,7 +4266,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "last_crawled": "2026-12-17T08:05:50Z"
     },
     "PT": {
       "count": 0,
@@ -4316,9 +4289,9 @@
       "last_crawled": "2026-12-16T13:53:20Z"
     },
     "TH": {
-      "count": 54,
-      "last_crawled": "2026-12-16T13:12:59Z"
+      "count": 53,
+      "last_crawled": "2026-12-17T08:05:50Z"
     }
   },
-  "updated": "2026-12-17T06:51:49Z"
+  "updated": "2026-12-17T08:05:50Z"
 }
