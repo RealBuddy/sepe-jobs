@@ -1,5 +1,5 @@
 {
-  "count": 455,
+  "count": 452,
   "failed_sectors": [],
   "offers": [
     {
@@ -1381,15 +1381,6 @@
     },
     {
       "date": "23/11/2026",
-      "id": "032026008410",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Grado o licenciatura en química, biología o biotecnología. programa investigo asturias (ref.: 8410)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008410&ret=B"
-    },
-    {
-      "date": "23/11/2026",
       "id": "032026008412",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -2488,15 +2479,6 @@
     },
     {
       "date": "10/12/2026",
-      "id": "032026008724",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Diseñador/a gráfico/a y multimedia (ref.: 8724) nuevos requisitos",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008724&ret=B"
-    },
-    {
-      "date": "10/12/2026",
       "id": "032026008726",
       "municipio": "Oviedo",
       "provincia": "Asturias",
@@ -2800,15 +2782,6 @@
       "sector": "IM",
       "title": "Operador/a cámara y edición (ref.: 8764)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008764&ret=B"
-    },
-    {
-      "date": "11/12/2026",
-      "id": "032026008765",
-      "municipio": "Vegadeo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Administrativo/a contrato para la obtención de la práctica profesional (ref.8765)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008765&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -4109,7 +4082,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "AU": {
       "count": 9,
@@ -4124,8 +4097,8 @@
       "last_crawled": "2026-12-19T05:54:48Z"
     },
     "EM": {
-      "count": 20,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "count": 18,
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "EO": {
       "count": 32,
@@ -4152,12 +4125,12 @@
       "last_crawled": "2026-12-19T08:50:06Z"
     },
     "IQ": {
-      "count": 7,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "count": 6,
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "IT": {
       "count": 1,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "MD": {
       "count": 2,
@@ -4169,7 +4142,7 @@
     },
     "MO": {
       "count": 10,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "MR": {
       "count": 14,
@@ -4177,7 +4150,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "PA": {
       "count": 0,
@@ -4189,7 +4162,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-18T10:21:44Z"
+      "last_crawled": "2026-12-19T09:53:47Z"
     },
     "SA": {
       "count": 80,
@@ -4212,5 +4185,5 @@
       "last_crawled": "2026-12-18T07:47:46Z"
     }
   },
-  "updated": "2026-12-19T08:50:06Z"
+  "updated": "2026-12-19T09:53:47Z"
 }
