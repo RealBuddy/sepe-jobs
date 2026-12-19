@@ -1,5 +1,5 @@
 {
-  "count": 464,
+  "count": 455,
   "failed_sectors": [],
   "offers": [
     {
@@ -399,15 +399,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007143&ret=B"
     },
     {
-      "date": "19/11/2026",
-      "id": "032026007158",
-      "municipio": "Langreo",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Enfermero/a (ref.: 7158)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007158&ret=B"
-    },
-    {
       "date": "27/11/2026",
       "id": "032026007159",
       "municipio": "Langreo",
@@ -703,15 +694,6 @@
       "sector": "SA",
       "title": "Enfermero/a (ref. 7705)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007705&ret=B"
-    },
-    {
-      "date": "20/11/2026",
-      "id": "032026007713",
-      "municipio": "Corvera de asturias",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "5 gerocultores/as (ref.: 7713)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007713&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -1092,15 +1074,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008174&ret=B"
     },
     {
-      "date": "11/12/2026",
-      "id": "032026008188",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "2 puestos de gerocultor/a (ref 8188)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008188&ret=B"
-    },
-    {
       "date": "17/12/2026",
       "id": "032026008197",
       "municipio": "Mieres",
@@ -1162,15 +1135,6 @@
       "sector": "AO",
       "title": "nuevos requisitos administrativo/a - contrato formativo obtención práctica profesional - ayto. sobrescobio (ref:8215)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008215&ret=B"
-    },
-    {
-      "date": "11/12/2026",
-      "id": "032026008217",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "IA",
-      "title": "Nueva difusión: responsable de calidad y seguridad en industria alimentaria (ref. 8217)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008217&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -1308,15 +1272,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008333&ret=B"
     },
     {
-      "date": "19/11/2026",
-      "id": "032026008340",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Operador/a de grúa pórtico (ref: 8340)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008340&ret=B"
-    },
-    {
       "date": "15/12/2026",
       "id": "032026008346",
       "municipio": "Gijón",
@@ -1342,6 +1297,15 @@
       "sector": "AO",
       "title": "Auxiliar administrativo/a (ref.:8367)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008367&ret=B"
+    },
+    {
+      "date": "18/12/2026",
+      "id": "032026008369",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "TC",
+      "title": "Conductor/a profesional (ref.: 8369) nueva difusion",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008369&ret=B"
     },
     {
       "date": "20/11/2026",
@@ -1396,24 +1360,6 @@
       "sector": "SP",
       "title": "Monitor/a de gimnasio (ref:8387)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008387&ret=B"
-    },
-    {
-      "date": "20/11/2026",
-      "id": "032026008390",
-      "municipio": "Llanes",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Oficial 3ª carpintería aluminio (ref.8390)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008390&ret=B"
-    },
-    {
-      "date": "23/11/2026",
-      "id": "032026008397",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Enfermero/a en residencia geriátrica (ref.8397)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008397&ret=B"
     },
     {
       "date": "01/12/2026",
@@ -1486,15 +1432,6 @@
       "sector": "AU",
       "title": "Mecánico/a de automoción (ref.: 8428)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008428&ret=B"
-    },
-    {
-      "date": "23/11/2026",
-      "id": "032026008433",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "TC",
-      "title": "Conductor/a de camión trailer (ref: 8433)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008433&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -1722,7 +1659,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008524&ret=B"
     },
     {
-      "date": "10/12/2026",
+      "date": "18/12/2026",
       "id": "032026008530",
       "municipio": "Navia",
       "provincia": "Asturias",
@@ -2407,15 +2344,6 @@
     },
     {
       "date": "09/12/2026",
-      "id": "032026008702",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Auxiliar atención personas discapacidad en campamento (ref.: 8702)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008702&ret=B"
-    },
-    {
-      "date": "09/12/2026",
       "id": "032026008703",
       "municipio": "Tapia de casariego",
       "provincia": "Asturias",
@@ -2569,15 +2497,6 @@
     },
     {
       "date": "10/12/2026",
-      "id": "032026008725",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Soldador/a mig/mag (ref: 8725)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008725&ret=B"
-    },
-    {
-      "date": "10/12/2026",
       "id": "032026008726",
       "municipio": "Oviedo",
       "provincia": "Asturias",
@@ -2719,15 +2638,6 @@
       "sector": "TH",
       "title": "Ayudante de camarero/a (ref.: 8743)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008743&ret=B"
-    },
-    {
-      "date": "10/12/2026",
-      "id": "032026008744",
-      "municipio": "Llanes",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Gerocultor (ref. 8744)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008744&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -2908,15 +2818,6 @@
       "sector": "MO",
       "title": "2 instaladores/as electricos/as oficial de primera(ref.:8766)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008766&ret=B"
-    },
-    {
-      "date": "11/12/2026",
-      "id": "032026008767",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "IA",
-      "title": "Operario/a de produccion (ref.:8767)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008767&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -4153,12 +4054,30 @@
     },
     {
       "date": "18/12/2026",
+      "id": "032026008924",
+      "municipio": "Llanera",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "Enfermero/a (ref. 8924)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008924&ret=B"
+    },
+    {
+      "date": "18/12/2026",
       "id": "032026008925",
       "municipio": "Castrillon",
       "provincia": "Asturias",
       "sector": "DO",
       "title": "Profesor/a de apoyo y refuerzo escolar (ref: 8925)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008925&ret=B"
+    },
+    {
+      "date": "18/12/2026",
+      "id": "032026008926",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "Fisioterapeuta en unidad de rehabilitación traumatológica deportiva (ref: 8926)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008926&ret=B"
     },
     {
       "date": "18/12/2026",
@@ -4217,8 +4136,8 @@
       "last_crawled": "2026-12-18T07:47:46Z"
     },
     "IA": {
-      "count": 10,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "count": 8,
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "IG": {
       "count": 0,
@@ -4229,8 +4148,8 @@
       "last_crawled": "2026-12-18T07:47:46Z"
     },
     "IP": {
-      "count": 16,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "count": 13,
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "IQ": {
       "count": 7,
@@ -4246,7 +4165,7 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "MO": {
       "count": 10,
@@ -4254,7 +4173,7 @@
     },
     "MR": {
       "count": 14,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "MT": {
       "count": 2,
@@ -4273,12 +4192,12 @@
       "last_crawled": "2026-12-18T10:21:44Z"
     },
     "SA": {
-      "count": 84,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "count": 80,
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "SF": {
       "count": 1,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "SP": {
       "count": 88,
@@ -4286,12 +4205,12 @@
     },
     "TC": {
       "count": 18,
-      "last_crawled": "2026-12-18T09:02:12Z"
+      "last_crawled": "2026-12-19T08:50:06Z"
     },
     "TH": {
       "count": 54,
       "last_crawled": "2026-12-18T07:47:46Z"
     }
   },
-  "updated": "2026-12-19T05:54:48Z"
+  "updated": "2026-12-19T08:50:06Z"
 }

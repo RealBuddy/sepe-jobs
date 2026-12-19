@@ -3,7 +3,7 @@
 - **Профессия (ES):** Nueva difusión-4 oficiales de 3ª-tubero/a de astilleros en navia y castropol
 - **Оригинальное название:** Nueva difusión-4 oficiales de 3ª-tubero/a de astilleros en navia y castropol(ref.:8530)
 - **Город:** Navia (Asturias)
-- **Дата публикации:** 10/12/2026
+- **Дата публикации:** 18/12/2026
 - **ID оферты:** 032026008530
 
 ## 👉 Откликнуться на вакансию
