@@ -3,7 +3,7 @@
 - **Профессия (ES):** puestos personal de cocina hostelería
 - **Оригинальное название:** 3 puestos personal de cocina hostelería (ref.: 8578)
 - **Город:** Oviedo (Asturias)
-- **Дата публикации:** 17/12/2026
+- **Дата публикации:** 18/12/2026
 - **ID оферты:** 032026008578
 
 ## 👉 Откликнуться на вакансию
