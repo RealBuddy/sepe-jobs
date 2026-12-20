@@ -1,5 +1,5 @@
 {
-  "count": 452,
+  "count": 451,
   "failed_sectors": [],
   "offers": [
     {
@@ -613,15 +613,6 @@
       "sector": "SP",
       "title": "Limpiador/a de empresa (ref. 7488)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007488&ret=B"
-    },
-    {
-      "date": "22/10/2026",
-      "id": "032026007542",
-      "municipio": "Soto del barco",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "1 técnico/a auxiliar de spa (ref: 7542)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007542&ret=B"
     },
     {
       "date": "19/11/2026",
@@ -4074,7 +4065,7 @@
   "sectors": {
     "AA": {
       "count": 7,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "AO": {
       "count": 30,
@@ -4090,11 +4081,11 @@
     },
     "CC": {
       "count": 46,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "DO": {
       "count": 8,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "EM": {
       "count": 18,
@@ -4114,7 +4105,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "IM": {
       "count": 3,
@@ -4134,7 +4125,7 @@
     },
     "MD": {
       "count": 2,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "MN": {
       "count": 0,
@@ -4154,7 +4145,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "PC": {
       "count": 0,
@@ -4173,8 +4164,8 @@
       "last_crawled": "2026-12-19T08:50:06Z"
     },
     "SP": {
-      "count": 88,
-      "last_crawled": "2026-12-19T05:54:48Z"
+      "count": 87,
+      "last_crawled": "2026-12-20T05:53:03Z"
     },
     "TC": {
       "count": 18,
@@ -4185,5 +4176,5 @@
       "last_crawled": "2026-12-18T07:47:46Z"
     }
   },
-  "updated": "2026-12-19T09:53:47Z"
+  "updated": "2026-12-20T05:53:03Z"
 }
