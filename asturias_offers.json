@@ -1,5 +1,5 @@
 {
-  "count": 452,
+  "count": 448,
   "failed_sectors": [],
   "offers": [
     {
@@ -201,15 +201,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006278&ret=B"
     },
     {
-      "date": "21/10/2026",
-      "id": "032026006356",
-      "municipio": "Grado",
-      "provincia": "Asturias",
-      "sector": "MR",
-      "title": "Encargado/a electricista (ref.6356)nueva difusión",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006356&ret=B"
-    },
-    {
       "date": "30/11/2026",
       "id": "032026006374",
       "municipio": "Navia",
@@ -262,15 +253,6 @@
       "sector": "SA",
       "title": "Nueva difusión: fisioterapueta (ref. 6722)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006722&ret=B"
-    },
-    {
-      "date": "09/11/2026",
-      "id": "032026006813",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "IP",
-      "title": "Calderero/a (ref: 6813)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006813&ret=B"
     },
     {
       "date": "18/12/2026",
@@ -930,15 +912,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008071&ret=B"
     },
     {
-      "date": "30/11/2026",
-      "id": "032026008078",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Farmaceutico/a (ref.:8078)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008078&ret=B"
-    },
-    {
       "date": "10/12/2026",
       "id": "032026008083",
       "municipio": "Gijón",
@@ -1279,15 +1252,6 @@
       "sector": "TC",
       "title": "Conductor/a profesional (ref.: 8369) nueva difusion",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008369&ret=B"
-    },
-    {
-      "date": "20/11/2026",
-      "id": "032026008377",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "MR",
-      "title": "Mantenimiento eléctrico (ref: 8377)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008377&ret=B"
     },
     {
       "date": "17/12/2026",
@@ -4110,7 +4074,7 @@
     },
     "IA": {
       "count": 8,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "IG": {
       "count": 0,
@@ -4121,8 +4085,8 @@
       "last_crawled": "2026-12-20T07:39:26Z"
     },
     "IP": {
-      "count": 13,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "count": 12,
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "IQ": {
       "count": 6,
@@ -4138,15 +4102,15 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "MO": {
       "count": 10,
       "last_crawled": "2026-12-19T09:53:47Z"
     },
     "MR": {
-      "count": 14,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "count": 12,
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "MT": {
       "count": 2,
@@ -4165,12 +4129,12 @@
       "last_crawled": "2026-12-19T09:53:47Z"
     },
     "SA": {
-      "count": 80,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "count": 79,
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "SF": {
       "count": 1,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "SP": {
       "count": 87,
@@ -4178,12 +4142,12 @@
     },
     "TC": {
       "count": 18,
-      "last_crawled": "2026-12-19T08:50:06Z"
+      "last_crawled": "2026-12-20T08:56:19Z"
     },
     "TH": {
       "count": 54,
       "last_crawled": "2026-12-20T07:39:26Z"
     }
   },
-  "updated": "2026-12-20T07:39:26Z"
+  "updated": "2026-12-20T08:56:19Z"
 }
