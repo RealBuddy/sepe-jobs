@@ -1,5 +1,5 @@
 {
-  "count": 448,
+  "count": 447,
   "failed_sectors": [],
   "offers": [
     {
@@ -199,15 +199,6 @@
       "sector": "SF",
       "title": "Agente comercial de seguros (ref. 6278)-nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006278&ret=B"
-    },
-    {
-      "date": "30/11/2026",
-      "id": "032026006374",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Nueva difusión-mediador/a comunicativo/a- (ref.:6374)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006374&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -1882,15 +1873,6 @@
       "sector": "CC",
       "title": "4 puestos personal para reposición (ref.8610)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008610&ret=B"
-    },
-    {
-      "date": "02/12/2026",
-      "id": "032026008617",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Técnico/a de comunicación (ref.: 8617)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008617&ret=B"
     },
     {
       "date": "02/12/2026",
@@ -4018,6 +4000,15 @@
     },
     {
       "date": "21/12/2026",
+      "id": "032026008943",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "2 puestos de montador/a de estructuras metálicas (ref. 8943)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008943&ret=B"
+    },
+    {
+      "date": "21/12/2026",
       "id": "032026008945",
       "municipio": "Tineo",
       "provincia": "Asturias",
@@ -4046,7 +4037,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "AU": {
       "count": 7,
@@ -4061,8 +4052,8 @@
       "last_crawled": "2026-12-21T06:49:51Z"
     },
     "EM": {
-      "count": 18,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "count": 16,
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "EO": {
       "count": 35,
@@ -4090,11 +4081,11 @@
     },
     "IQ": {
       "count": 6,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "IT": {
       "count": 1,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "MD": {
       "count": 2,
@@ -4105,8 +4096,8 @@
       "last_crawled": "2026-12-21T09:58:07Z"
     },
     "MO": {
-      "count": 10,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "count": 11,
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "MR": {
       "count": 12,
@@ -4114,7 +4105,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "PA": {
       "count": 0,
@@ -4126,7 +4117,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-19T09:53:47Z"
+      "last_crawled": "2026-12-21T11:33:43Z"
     },
     "SA": {
       "count": 79,
@@ -4149,5 +4140,5 @@
       "last_crawled": "2026-12-21T08:27:20Z"
     }
   },
-  "updated": "2026-12-21T09:58:07Z"
+  "updated": "2026-12-21T11:33:43Z"
 }
