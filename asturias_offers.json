@@ -1182,6 +1182,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008323&ret=B"
     },
     {
+      "date": "21/12/2026",
+      "id": "032026008328",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "EO",
+      "title": "Encofrador/a (ref. 8328)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008328&ret=B"
+    },
+    {
       "date": "18/11/2026",
       "id": "032026008331",
       "municipio": "Siero",
@@ -1938,6 +1947,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008642&ret=B"
     },
     {
+      "date": "21/12/2026",
+      "id": "032026008643",
+      "municipio": "Villayon",
+      "provincia": "Asturias",
+      "sector": "AO",
+      "title": "Técnico/a de apoyo a secretaría ayto villayón programa contratos formativos para obtención de la práctica profesional (ref.:8643)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008643&ret=B"
+    },
+    {
       "date": "03/12/2026",
       "id": "032026008650",
       "municipio": "Corvera de asturias",
@@ -2053,15 +2071,6 @@
       "sector": "FE",
       "title": "Técnico/a electricista. contrato formativos para la obtención de la práctica profesional - ayuntamiento de tineo (ref: 8675)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008675&ret=B"
-    },
-    {
-      "date": "04/12/2026",
-      "id": "032026008676",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "TH",
-      "title": "Camarero/a en patines (ref.8676)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008676&ret=B"
     },
     {
       "date": "04/12/2026",
@@ -2566,15 +2575,6 @@
       "sector": "TH",
       "title": "Ayudante de cocina (ref.:8755)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008755&ret=B"
-    },
-    {
-      "date": "11/12/2026",
-      "id": "032026008756",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "EO",
-      "title": "Encofrador o encofradora ofic. 1ª (ref: 8756)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008756&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -4014,8 +4014,8 @@
       "last_crawled": "2026-12-21T06:49:51Z"
     },
     "AO": {
-      "count": 30,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "count": 31,
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "AR": {
       "count": 0,
@@ -4023,7 +4023,7 @@
     },
     "AU": {
       "count": 7,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "CC": {
       "count": 45,
@@ -4039,11 +4039,11 @@
     },
     "EO": {
       "count": 35,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "FE": {
       "count": 2,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "IA": {
       "count": 8,
@@ -4055,7 +4055,7 @@
     },
     "IM": {
       "count": 3,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "IP": {
       "count": 12,
@@ -4095,7 +4095,7 @@
     },
     "PC": {
       "count": 0,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "last_crawled": "2026-12-21T08:27:20Z"
     },
     "PT": {
       "count": 0,
@@ -4118,9 +4118,9 @@
       "last_crawled": "2026-12-20T08:56:19Z"
     },
     "TH": {
-      "count": 54,
-      "last_crawled": "2026-12-20T07:39:26Z"
+      "count": 53,
+      "last_crawled": "2026-12-21T08:27:20Z"
     }
   },
-  "updated": "2026-12-21T06:49:51Z"
+  "updated": "2026-12-21T08:27:20Z"
 }
