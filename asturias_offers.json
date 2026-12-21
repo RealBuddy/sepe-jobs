@@ -1,5 +1,5 @@
 {
-  "count": 448,
+  "count": 445,
   "failed_sectors": [],
   "offers": [
     {
@@ -1110,15 +1110,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008225&ret=B"
     },
     {
-      "date": "20/11/2026",
-      "id": "032026008231",
-      "municipio": "Corvera de asturias",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Auxiliares de ayuda a domicilio para corvera y gozón (ref: 8231)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008231&ret=B"
-    },
-    {
       "date": "16/12/2026",
       "id": "032026008240",
       "municipio": "Gijón",
@@ -1795,15 +1786,6 @@
     },
     {
       "date": "01/12/2026",
-      "id": "032026008582",
-      "municipio": "Navia",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Dependiente/a de pescadería (ref.:8582)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008582&ret=B"
-    },
-    {
-      "date": "01/12/2026",
       "id": "032026008586",
       "municipio": "Noreña",
       "provincia": "Asturias",
@@ -2359,15 +2341,6 @@
       "sector": "SP",
       "title": "Limpiador/a ( ref. 8721 )",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008721&ret=B"
-    },
-    {
-      "date": "10/12/2026",
-      "id": "032026008722",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Empleado/a hogar interno/a (ref: 8722)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008722&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -3504,15 +3477,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008867&ret=B"
     },
     {
-      "date": "16/12/2026",
-      "id": "032026008868",
-      "municipio": "Mieres",
-      "provincia": "Asturias",
-      "sector": "DO",
-      "title": "Formador/a - monitor/a para certificado de atención sociosanitaria (ref.: 8868)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008868&ret=B"
-    },
-    {
       "date": "17/12/2026",
       "id": "032026008869",
       "municipio": "Siero",
@@ -4033,12 +3997,21 @@
       "sector": "EO",
       "title": "2 peones/as de servicios múltiples. plan de empleo del ayuntamiento de candamo (ref. 8935).",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008935&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008937",
+      "municipio": "Siero",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Psicólogo personas con discapacidad intelectual (ref. 8937)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008937&ret=B"
     }
   ],
   "sectors": {
     "AA": {
       "count": 7,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "AO": {
       "count": 30,
@@ -4053,12 +4026,12 @@
       "last_crawled": "2026-12-20T07:39:26Z"
     },
     "CC": {
-      "count": 46,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "count": 45,
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "DO": {
-      "count": 8,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "count": 7,
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "EM": {
       "count": 18,
@@ -4078,7 +4051,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "IM": {
       "count": 3,
@@ -4098,7 +4071,7 @@
     },
     "MD": {
       "count": 2,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "MN": {
       "count": 0,
@@ -4118,7 +4091,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "PC": {
       "count": 0,
@@ -4137,8 +4110,8 @@
       "last_crawled": "2026-12-20T08:56:19Z"
     },
     "SP": {
-      "count": 87,
-      "last_crawled": "2026-12-20T05:53:03Z"
+      "count": 86,
+      "last_crawled": "2026-12-21T06:49:51Z"
     },
     "TC": {
       "count": 18,
@@ -4149,5 +4122,5 @@
       "last_crawled": "2026-12-20T07:39:26Z"
     }
   },
-  "updated": "2026-12-20T08:56:19Z"
+  "updated": "2026-12-21T06:49:51Z"
 }
