@@ -1,5 +1,5 @@
 {
-  "count": 445,
+  "count": 448,
   "failed_sectors": [],
   "offers": [
     {
@@ -226,6 +226,15 @@
       "sector": "IA",
       "title": "nueva difusión oficial de panadería (ref.6444)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006444&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026006567",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "nueva difusión protésico/a dental (ref:6567)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006567&ret=B"
     },
     {
       "date": "26/11/2026",
@@ -994,15 +1003,6 @@
     },
     {
       "date": "12/11/2026",
-      "id": "032026008149",
-      "municipio": "Amieva",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Gerocultor/a (ref:8149)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008149&ret=B"
-    },
-    {
-      "date": "12/11/2026",
       "id": "032026008160",
       "municipio": "Noreña",
       "provincia": "Asturias",
@@ -1290,7 +1290,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008387&ret=B"
     },
     {
-      "date": "01/12/2026",
+      "date": "21/12/2026",
       "id": "032026008400",
       "municipio": "Carreño",
       "provincia": "Asturias",
@@ -1558,15 +1558,6 @@
       "sector": "SA",
       "title": "Farmacéutico/a (ref: 8517)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008517&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026008524",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SA",
-      "title": "Higienista bucodental (ref.: 8524)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008524&ret=B"
     },
     {
       "date": "18/12/2026",
@@ -3909,6 +3900,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008922&ret=B"
     },
     {
+      "date": "21/12/2026",
+      "id": "032026008923",
+      "municipio": "Llanes",
+      "provincia": "Asturias",
+      "sector": "SA",
+      "title": "Gerocultor (ref. 8923)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008923&ret=B"
+    },
+    {
       "date": "18/12/2026",
       "id": "032026008924",
       "municipio": "Llanera",
@@ -4006,6 +4006,33 @@
       "sector": "SP",
       "title": "Psicólogo personas con discapacidad intelectual (ref. 8937)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008937&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008940",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "TC",
+      "title": "Chófer repartidor (ref: 8940)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008940&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008945",
+      "municipio": "Tineo",
+      "provincia": "Asturias",
+      "sector": "TC",
+      "title": "Conductor repartidor(ref. 8945)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008945&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008947",
+      "municipio": "Villaviciosa",
+      "provincia": "Asturias",
+      "sector": "TC",
+      "title": "2 puestos de conductor/a camión grúa (ref.: 8947)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008947&ret=B"
     }
   ],
   "sectors": {
@@ -4047,7 +4074,7 @@
     },
     "IA": {
       "count": 8,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "IG": {
       "count": 0,
@@ -4059,7 +4086,7 @@
     },
     "IP": {
       "count": 12,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "IQ": {
       "count": 6,
@@ -4075,7 +4102,7 @@
     },
     "MN": {
       "count": 0,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "MO": {
       "count": 10,
@@ -4083,7 +4110,7 @@
     },
     "MR": {
       "count": 12,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "MT": {
       "count": 2,
@@ -4103,24 +4130,24 @@
     },
     "SA": {
       "count": 79,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "SF": {
       "count": 1,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "SP": {
       "count": 86,
       "last_crawled": "2026-12-21T06:49:51Z"
     },
     "TC": {
-      "count": 18,
-      "last_crawled": "2026-12-20T08:56:19Z"
+      "count": 21,
+      "last_crawled": "2026-12-21T09:58:07Z"
     },
     "TH": {
       "count": 53,
       "last_crawled": "2026-12-21T08:27:20Z"
     }
   },
-  "updated": "2026-12-21T08:27:20Z"
+  "updated": "2026-12-21T09:58:07Z"
 }

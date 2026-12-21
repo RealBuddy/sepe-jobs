@@ -3,7 +3,7 @@
 - **Профессия (ES):** nueva difusión :tco./a de montaje de equipos
 - **Оригинальное название:** nueva difusión :tco./a de montaje de equipos (ref: 8400)
 - **Город:** Carreño (Asturias)
-- **Дата публикации:** 01/12/2026
+- **Дата публикации:** 21/12/2026
 - **ID оферты:** 032026008400
 
 ## 👉 Откликнуться на вакансию
