@@ -1,9 +1,9 @@
-# Conductor/a de camión grúa
+# Nueva difusión - conductor/a de camión grúa
 
-- **Профессия (ES):** Conductor/a de camión grúa
-- **Оригинальное название:** Conductor/a de camión grúa (ref. 8423)
+- **Профессия (ES):** Nueva difusión - conductor/a de camión grúa
+- **Оригинальное название:** Nueva difusión - conductor/a de camión grúa (ref. 8423)
 - **Город:** Siero (Asturias)
-- **Дата публикации:** 23/11/2026
+- **Дата публикации:** 22/12/2026
 - **ID оферты:** 032026008423
 
 ## 👉 Откликнуться на вакансию
