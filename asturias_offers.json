@@ -1,5 +1,5 @@
 {
-  "count": 459,
+  "count": 466,
   "failed_sectors": [],
   "offers": [
     {
@@ -208,6 +208,15 @@
       "sector": "SF",
       "title": "Agente comercial de seguros (ref. 6278)-nueva difusión",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006278&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026006374",
+      "municipio": "Navia",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Nueva difusión-mediador/a comunicativo/a- (ref.:6374)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026006374&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -1218,7 +1227,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008346&ret=B"
     },
     {
-      "date": "19/11/2026",
+      "date": "21/12/2026",
       "id": "032026008355",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -3603,6 +3612,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008897&ret=B"
     },
     {
+      "date": "22/12/2026",
+      "id": "032026008898",
+      "municipio": "Ribadesella",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Analista laboratorio(ref:8898)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008898&ret=B"
+    },
+    {
       "date": "17/12/2026",
       "id": "032026008899",
       "municipio": "San martin del rey aurelio",
@@ -3927,6 +3945,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008935&ret=B"
     },
     {
+      "date": "22/12/2026",
+      "id": "032026008936",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Investigador/a en nanosensores fotoluminiscentes para detección de contaminantes emergentes en agua y alimentos (ref.: 8936)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008936&ret=B"
+    },
+    {
       "date": "21/12/2026",
       "id": "032026008937",
       "municipio": "Siero",
@@ -3961,6 +3988,15 @@
       "sector": "TC",
       "title": "Chófer repartidor (ref: 8940)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008940&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008941",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Investigador/a en formación en catálisis sostenible con ácidos sólidos y fotocatálisis. programa investigo (ref.: 8941)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008941&ret=B"
     },
     {
       "date": "21/12/2026",
@@ -4054,6 +4090,15 @@
     },
     {
       "date": "22/12/2026",
+      "id": "032026008955",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Investigador/a en metodologías electronalíticas y de espectometría. programa investigo asturias (ref.: 8955)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008955&ret=B"
+    },
+    {
+      "date": "22/12/2026",
       "id": "032026008956",
       "municipio": "Oviedo",
       "provincia": "Asturias",
@@ -4099,6 +4144,15 @@
     },
     {
       "date": "22/12/2026",
+      "id": "032026008962",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "Investigador/a en economía verde programa investigo (ref.: 8962)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008962&ret=B"
+    },
+    {
+      "date": "22/12/2026",
       "id": "032026008963",
       "municipio": "Gijón",
       "provincia": "Asturias",
@@ -4132,6 +4186,15 @@
       "sector": "DO",
       "title": "Investigador/a en monitorización ambiental y contaminación en ecosistemas acuáticos programa investigo (ref.: 8966)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008966&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008974",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Investigador/a en transformación verde de cadenas de suministro agroalimentarias. programa investigo (ref.: 8974)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008974&ret=B"
     }
   ],
   "sectors": {
@@ -4145,7 +4208,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "AU": {
       "count": 7,
@@ -4160,8 +4223,8 @@
       "last_crawled": "2026-12-22T07:17:23Z"
     },
     "EM": {
-      "count": 16,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "count": 18,
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "EO": {
       "count": 35,
@@ -4188,12 +4251,12 @@
       "last_crawled": "2026-12-22T09:45:18Z"
     },
     "IQ": {
-      "count": 6,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "count": 11,
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "IT": {
       "count": 1,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "MD": {
       "count": 2,
@@ -4205,7 +4268,7 @@
     },
     "MO": {
       "count": 11,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "MR": {
       "count": 13,
@@ -4213,7 +4276,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "PA": {
       "count": 0,
@@ -4225,7 +4288,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-21T11:33:43Z"
+      "last_crawled": "2026-12-22T11:03:10Z"
     },
     "SA": {
       "count": 80,
@@ -4248,5 +4311,5 @@
       "last_crawled": "2026-12-21T08:27:20Z"
     }
   },
-  "updated": "2026-12-22T09:45:18Z"
+  "updated": "2026-12-22T11:03:10Z"
 }
