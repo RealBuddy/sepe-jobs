@@ -1,5 +1,5 @@
 {
-  "count": 447,
+  "count": 455,
   "failed_sectors": [],
   "offers": [
     {
@@ -28,6 +28,15 @@
       "sector": "IA",
       "title": "Oficial/a panadero - pastelero con discapacidad (ref: 251)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026000251&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026003054",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "7 puestos de auxiliar de ayuda a domicilio (ref.: 3054)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026003054&ret=B"
     },
     {
       "date": "24/11/2026",
@@ -1164,15 +1173,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008312&ret=B"
     },
     {
-      "date": "23/11/2026",
-      "id": "032026008323",
-      "municipio": "Llanes",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Agente inmobiliario - comercial captador/a (ref.8323)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008323&ret=B"
-    },
-    {
       "date": "21/12/2026",
       "id": "032026008328",
       "municipio": "Gijón",
@@ -1389,7 +1389,7 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008460&ret=B"
     },
     {
-      "date": "24/11/2026",
+      "date": "21/12/2026",
       "id": "032026008464",
       "municipio": "Llanera",
       "provincia": "Asturias",
@@ -1957,15 +1957,6 @@
     },
     {
       "date": "17/12/2026",
-      "id": "032026008655",
-      "municipio": "Aller",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Animador/a sociocultural (ref.:8655)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008655&ret=B"
-    },
-    {
-      "date": "17/12/2026",
       "id": "032026008658",
       "municipio": "Aller",
       "provincia": "Asturias",
@@ -2278,15 +2269,6 @@
       "sector": "MO",
       "title": "Técnico/a especialista en mantenimiento de hotel (torazo) (ref:8716)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008716&ret=B"
-    },
-    {
-      "date": "10/12/2026",
-      "id": "032026008717",
-      "municipio": "Siero",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Dependiente/a salón de té (ref.:8717)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008717&ret=B"
     },
     {
       "date": "10/12/2026",
@@ -2656,15 +2638,6 @@
       "sector": "MR",
       "title": "Electromecánico/a industrial (ref.: 8770)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008770&ret=B"
-    },
-    {
-      "date": "11/12/2026",
-      "id": "032026008771",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "CC",
-      "title": "Expendedor/a de combustible (ref. 8771)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008771&ret=B"
     },
     {
       "date": "11/12/2026",
@@ -3658,15 +3631,6 @@
     },
     {
       "date": "17/12/2026",
-      "id": "032026008896",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "SP",
-      "title": "Jefe/a división de sostenibilidad ambiental (ref. 8896)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008896&ret=B"
-    },
-    {
-      "date": "17/12/2026",
       "id": "032026008897",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -3991,12 +3955,39 @@
     },
     {
       "date": "21/12/2026",
+      "id": "032026008938",
+      "municipio": "Tineo",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Monitor de tiempo libre (ref. 8938)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008938&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008939",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Técnico/a en orientación laboral (ref:8939)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008939&ret=B"
+    },
+    {
+      "date": "21/12/2026",
       "id": "032026008940",
       "municipio": "Gijón",
       "provincia": "Asturias",
       "sector": "TC",
       "title": "Chófer repartidor (ref: 8940)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008940&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008942",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Psicólogo/a (ref: 8942)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008942&ret=B"
     },
     {
       "date": "21/12/2026",
@@ -4009,6 +4000,15 @@
     },
     {
       "date": "21/12/2026",
+      "id": "032026008944",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Ayudante/a de oficios varios (ref: 8944)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008944&ret=B"
+    },
+    {
+      "date": "21/12/2026",
       "id": "032026008945",
       "municipio": "Tineo",
       "provincia": "Asturias",
@@ -4018,18 +4018,90 @@
     },
     {
       "date": "21/12/2026",
+      "id": "032026008946",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Animador/a socio cultural (ref: 8946)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008946&ret=B"
+    },
+    {
+      "date": "21/12/2026",
       "id": "032026008947",
       "municipio": "Villaviciosa",
       "provincia": "Asturias",
       "sector": "TC",
       "title": "2 puestos de conductor/a camión grúa (ref.: 8947)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008947&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008948",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Monitor/a deportivo/a (ref.:8948)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008948&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008956",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Investigador/a arqueología digital y análisis espacial programa investigo (ref.: 8956)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008956&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008958",
+      "municipio": "Mieres",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Investigador/a en i+d monitorización de aguas residuales programa investigo (ref.: 8958)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008958&ret=B"
+    },
+    {
+      "date": "21/12/2026",
+      "id": "032026008959",
+      "municipio": "Aviles",
+      "provincia": "Asturias",
+      "sector": "SP",
+      "title": "Limpiador o limpiadora (ref: 8959 )",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008959&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008960",
+      "municipio": "Mieres",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Ingeniero/a en modelización y simulación de sistemas energéticos basados en hidrógeno programa investigo (ref.: 8960)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008960&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008961",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Investigador/a en servicios ecosistémicos y agroalimentación. programa investigo (ref.: 8961)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008961&ret=B"
+    },
+    {
+      "date": "22/12/2026",
+      "id": "032026008966",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "DO",
+      "title": "Investigador/a en monitorización ambiental y contaminación en ecosistemas acuáticos programa investigo (ref.: 8966)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008966&ret=B"
     }
   ],
   "sectors": {
     "AA": {
       "count": 7,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "AO": {
       "count": 31,
@@ -4044,12 +4116,12 @@
       "last_crawled": "2026-12-21T08:27:20Z"
     },
     "CC": {
-      "count": 45,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "count": 42,
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "DO": {
-      "count": 7,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "count": 12,
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "EM": {
       "count": 16,
@@ -4069,7 +4141,7 @@
     },
     "IG": {
       "count": 0,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "IM": {
       "count": 3,
@@ -4089,7 +4161,7 @@
     },
     "MD": {
       "count": 2,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "MN": {
       "count": 0,
@@ -4109,7 +4181,7 @@
     },
     "PA": {
       "count": 0,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "PC": {
       "count": 0,
@@ -4128,8 +4200,8 @@
       "last_crawled": "2026-12-21T09:58:07Z"
     },
     "SP": {
-      "count": 86,
-      "last_crawled": "2026-12-21T06:49:51Z"
+      "count": 92,
+      "last_crawled": "2026-12-22T07:17:23Z"
     },
     "TC": {
       "count": 21,
@@ -4140,5 +4212,5 @@
       "last_crawled": "2026-12-21T08:27:20Z"
     }
   },
-  "updated": "2026-12-21T11:33:43Z"
+  "updated": "2026-12-22T07:17:23Z"
 }
