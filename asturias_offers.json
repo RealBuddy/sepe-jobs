@@ -1,5 +1,5 @@
 {
-  "count": 457,
+  "count": 454,
   "failed_sectors": [],
   "offers": [
     {
@@ -325,15 +325,6 @@
       "sector": "SA",
       "title": "nueva difusión gerocultor/a (ref. 7101)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007101&ret=B"
-    },
-    {
-      "date": "03/12/2026",
-      "id": "032026007111",
-      "municipio": "Nava",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "nueva difusión delineante (ref.7111)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026007111&ret=B"
     },
     {
       "date": "14/12/2026",
@@ -1246,15 +1237,6 @@
     },
     {
       "date": "24/11/2026",
-      "id": "032026008434",
-      "municipio": "Aviles",
-      "provincia": "Asturias",
-      "sector": "MO",
-      "title": "Montador/a de estructuras metálicas (ref. 8434)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008434&ret=B"
-    },
-    {
-      "date": "24/11/2026",
       "id": "032026008437",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -1371,15 +1353,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008501&ret=B"
     },
     {
-      "date": "27/11/2026",
-      "id": "032026008503",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Programador/a - programa investigo (ref. 8503)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008503&ret=B"
-    },
-    {
       "date": "26/11/2026",
       "id": "032026008506",
       "municipio": "Llanera",
@@ -1387,15 +1360,6 @@
       "sector": "IP",
       "title": "Calderero/a (ref. 8506)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008506&ret=B"
-    },
-    {
-      "date": "27/11/2026",
-      "id": "032026008508",
-      "municipio": "Llanera",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Ingeniero/a de digitalización-programa investigo (ref. 8508)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008508&ret=B"
     },
     {
       "date": "17/12/2026",
@@ -2008,15 +1972,6 @@
       "sector": "MO",
       "title": "Reparador/a de maquinaria (ref. 8700)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008700&ret=B"
-    },
-    {
-      "date": "09/12/2026",
-      "id": "032026008701",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "EM",
-      "title": "Responsable de proyectos industriales (ref.: 8701)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008701&ret=B"
     },
     {
       "date": "09/12/2026",
@@ -4107,6 +4062,15 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008983&ret=B"
     },
     {
+      "date": "22/12/2026",
+      "id": "032026008984",
+      "municipio": "Gijón",
+      "provincia": "Asturias",
+      "sector": "MO",
+      "title": "Electricista (ref.: 8984)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008984&ret=B"
+    },
+    {
       "date": "23/12/2026",
       "id": "032026008985",
       "municipio": "Llanera",
@@ -4114,6 +4078,15 @@
       "sector": "SA",
       "title": "Gerocultor/a (ref:8985)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008985&ret=B"
+    },
+    {
+      "date": "23/12/2026",
+      "id": "032026008992",
+      "municipio": "Oviedo",
+      "provincia": "Asturias",
+      "sector": "EM",
+      "title": "Programa investigo-analista junior consultoría de sanidad (ref:8992)",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008992&ret=B"
     }
   ],
   "sectors": {
@@ -4127,7 +4100,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "AU": {
       "count": 6,
@@ -4142,8 +4115,8 @@
       "last_crawled": "2026-12-23T06:52:32Z"
     },
     "EM": {
-      "count": 18,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "count": 15,
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "EO": {
       "count": 34,
@@ -4171,11 +4144,11 @@
     },
     "IQ": {
       "count": 11,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "IT": {
       "count": 1,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "MD": {
       "count": 2,
@@ -4187,7 +4160,7 @@
     },
     "MO": {
       "count": 11,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "MR": {
       "count": 13,
@@ -4195,7 +4168,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "PA": {
       "count": 0,
@@ -4207,7 +4180,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-22T11:03:10Z"
+      "last_crawled": "2026-12-23T11:13:17Z"
     },
     "SA": {
       "count": 78,
@@ -4230,5 +4203,5 @@
       "last_crawled": "2026-12-23T08:22:55Z"
     }
   },
-  "updated": "2026-12-23T09:26:43Z"
+  "updated": "2026-12-23T11:13:17Z"
 }
