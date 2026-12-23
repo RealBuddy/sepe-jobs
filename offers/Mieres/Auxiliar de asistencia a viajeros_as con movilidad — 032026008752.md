@@ -3,7 +3,7 @@
 - **Профессия (ES):** Auxiliar de asistencia a viajeros/as con movilidad reducida
 - **Оригинальное название:** Auxiliar de asistencia a viajeros/as con movilidad reducida (ref.: 8752)
 - **Город:** Mieres (Asturias)
-- **Дата публикации:** 11/12/2026
+- **Дата публикации:** 23/12/2026
 - **ID оферты:** 032026008752
 
 ## 👉 Откликнуться на вакансию
