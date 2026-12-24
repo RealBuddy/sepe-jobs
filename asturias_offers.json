@@ -1,5 +1,5 @@
 {
-  "count": 441,
+  "count": 438,
   "failed_sectors": [],
   "offers": [
     {
@@ -1362,24 +1362,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008537&ret=B"
     },
     {
-      "date": "01/12/2026",
-      "id": "032026008541",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Programa investigo: químico/a investigador/a: detección y eliminación electroquímica de contaminantes en agua. (ref. 8541)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008541&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008542",
-      "municipio": "Gijón",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Programa investigo. biólogo/a para formulación de nuevas dietas para acuicultura. (ref. 8542)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008542&ret=B"
-    },
-    {
       "date": "30/11/2026",
       "id": "032026008550",
       "municipio": "Llanes",
@@ -1405,15 +1387,6 @@
       "sector": "MO",
       "title": "Instalador/a estructuras metálicas ligeras (ref. 8553)",
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008553&ret=B"
-    },
-    {
-      "date": "01/12/2026",
-      "id": "032026008554",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Investigador/a químico/a-programa investigo (ref.8554)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008554&ret=B"
     },
     {
       "date": "30/11/2026",
@@ -3450,15 +3423,6 @@
       "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008940&ret=B"
     },
     {
-      "date": "22/12/2026",
-      "id": "032026008941",
-      "municipio": "Oviedo",
-      "provincia": "Asturias",
-      "sector": "IQ",
-      "title": "Investigador/a en formación en catálisis sostenible con ácidos sólidos y fotocatálisis. programa investigo (ref.: 8941)",
-      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008941&ret=B"
-    },
-    {
       "date": "21/12/2026",
       "id": "032026008942",
       "municipio": "Oviedo",
@@ -3928,6 +3892,15 @@
     },
     {
       "date": "23/12/2026",
+      "id": "032026008999",
+      "municipio": "Gozon",
+      "provincia": "Asturias",
+      "sector": "IQ",
+      "title": "nueva difusión cambio localidad investigador/a en obtencion de estilbenos naturales (ref.8999) programa investigo",
+      "url": "https://www.sistemanacionalempleo.es/OfertaDifusionWEB/detalleOferta.do?modo=inicio&id=032026008999&ret=B"
+    },
+    {
+      "date": "23/12/2026",
       "id": "032026009000",
       "municipio": "Siero",
       "provincia": "Asturias",
@@ -3983,7 +3956,7 @@
     },
     "AR": {
       "count": 0,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "AU": {
       "count": 6,
@@ -3999,7 +3972,7 @@
     },
     "EM": {
       "count": 15,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "EO": {
       "count": 33,
@@ -4026,12 +3999,12 @@
       "last_crawled": "2026-12-24T09:43:40Z"
     },
     "IQ": {
-      "count": 11,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "count": 8,
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "IT": {
       "count": 1,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "MD": {
       "count": 2,
@@ -4043,7 +4016,7 @@
     },
     "MO": {
       "count": 11,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "MR": {
       "count": 13,
@@ -4051,7 +4024,7 @@
     },
     "MT": {
       "count": 2,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "PA": {
       "count": 0,
@@ -4063,7 +4036,7 @@
     },
     "PT": {
       "count": 0,
-      "last_crawled": "2026-12-23T11:13:17Z"
+      "last_crawled": "2026-12-24T11:12:09Z"
     },
     "SA": {
       "count": 77,
@@ -4086,5 +4059,5 @@
       "last_crawled": "2026-12-24T08:21:11Z"
     }
   },
-  "updated": "2026-12-24T09:43:40Z"
+  "updated": "2026-12-24T11:12:09Z"
 }
