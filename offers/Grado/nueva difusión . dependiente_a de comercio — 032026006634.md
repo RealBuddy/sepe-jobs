@@ -3,7 +3,7 @@
 - **Профессия (ES):** nueva difusión . dependiente/a de comercio
 - **Оригинальное название:** nueva difusión . dependiente/a de comercio (ref.6634)
 - **Город:** Grado (Asturias)
-- **Дата публикации:** 16/12/2026
+- **Дата публикации:** 23/12/2026
 - **ID оферты:** 032026006634
 
 ## 👉 Откликнуться на вакансию
